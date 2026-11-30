@@ -1,5 +1,5 @@
 {
-    "last_updated": "November 27, 2026 - 1:14 PM EST",
+    "last_updated": "November 30, 2026 - 1:14 PM EST",
     "publish_pricing": false,
     "items": [
         {
@@ -583,16 +583,6 @@
             "image": "images/250BX210K.png"
         },
         {
-            "id": "A6CLUB-BLK",
-            "name": "WORRYFREE 200W Wireless Party BT Speaker with One Microphone, Black",
-            "category": "Bluetooth Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Bluetooth Speakers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/A6CLUB-BLK.png"
-        },
-        {
             "id": "A6CLUB-BLU",
             "name": "WORRYFREE 200W Wireless Party BT Speaker with One Microphone, Blue",
             "category": "Bluetooth Speakers",
@@ -601,16 +591,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/A6CLUB-BLU.png"
-        },
-        {
-            "id": "A6CLUB-GRY",
-            "name": "WORRYFREE 200W Wireless Party BT Speaker with One Microphone, Gray",
-            "category": "Bluetooth Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Bluetooth Speakers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/A6CLUB-GRY.png"
         },
         {
             "id": "ABX-1220R",
@@ -1841,16 +1821,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/WP63-BLK.png"
-        },
-        {
-            "id": "WPB2-BLU",
-            "name": "WORRYFREE Party Box Wireless BT Speaker with two Microphones and Tripod, Dark Blue w/(TR1/HS-02)",
-            "category": "Bluetooth Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Bluetooth Speakers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/WPB2-BLU.png"
         },
         {
             "id": "WPB220M-BLK",
