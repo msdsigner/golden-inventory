@@ -1,5 +1,5 @@
 {
-    "last_updated": "November 30, 2026 - 1:14 PM EST",
+    "last_updated": "December 1, 2026 - 1:15 PM EST",
     "publish_pricing": false,
     "items": [
         {
@@ -1821,6 +1821,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/WP63-BLK.png"
+        },
+        {
+            "id": "WPB2-BLU",
+            "name": "WORRYFREE Party Box Wireless BT Speaker with two Microphones and Tripod, Dark Blue w/(TR1/HS-02)",
+            "category": "Bluetooth Speakers",
+            "parent_category": "Audio",
+            "sub_category": "Bluetooth Speakers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/WPB2-BLU.png"
         },
         {
             "id": "WPB220M-BLK",
@@ -5213,16 +5223,6 @@
             "image": "images/SM-720-2000.png"
         },
         {
-            "id": "SM-720-3000",
-            "name": "Emerald LED 30ft Strip Light with Remote",
-            "category": "Lighting",
-            "parent_category": "Electronics",
-            "sub_category": "Lighting",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/SM-720-3000.png"
-        },
-        {
             "id": "SM-720-5000",
             "name": "Emerald LED 50ft Strip Lights",
             "category": "Lighting",
@@ -5483,6 +5483,16 @@
             "image": "images/CC-MW7000-BK.png"
         },
         {
+            "id": "DAC08EUB3GDB/XS",
+            "name": "Danby 8,000 BTU Window Air Conditioner",
+            "category": "Microwaves",
+            "parent_category": "Small Kitchen Appliances",
+            "sub_category": "Microwaves",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "MT09V1B",
             "name": "Avanti 0.9 CF Microwave Oven - Blk",
             "category": "Microwaves",
@@ -5541,16 +5551,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/NN-SU65QB-RB.png"
-        },
-        {
-            "id": "NN-SU65QB/RBO",
-            "name": "Panasonic Microwave 1.3 cuft 1200W Inverter, RB, Black",
-            "category": "Microwaves",
-            "parent_category": "Refurbished",
-            "sub_category": "Microwaves",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/NN-SU65QB-RBO.png"
         },
         {
             "id": "NN-SU65QW/RB",
@@ -6533,6 +6533,16 @@
             "image": "images/TKTC6GB.png"
         },
         {
+            "id": "WK1515CWRU/ROA",
+            "name": "Toshiba 14,500 BTU 115-Volt Smart Wi-Fi Touch Control Window Air, RB",
+            "category": "Remotes",
+            "parent_category": "Refurbished",
+            "sub_category": "Remotes",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "CE23201",
             "name": "Continental 6 Cup Rice Cooker - White",
             "category": "Rice Cookers",
@@ -7373,6 +7383,56 @@
             "image": "images/LW5024.png"
         },
         {
+            "id": "MAW08S1DWT-T/ROA",
+            "name": "Midea 8,000 BTU Smart Window AC",
+            "category": "Window AC",
+            "parent_category": "Refurbished",
+            "sub_category": "Window AC",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "MAW12AV1QWT-C/ROA",
+            "name": "Midea 12,000 BTU DOE U-Shaped Smart Window Air Conditioner, for spaces up to 550 sq. ft.",
+            "category": "Window AC",
+            "parent_category": "Refurbished",
+            "sub_category": "Window AC",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "MAW14RV1CWT/ROA",
+            "name": "Midea 14,000 BTU DOE Smart Inverter Plus Window AC",
+            "category": "Window AC",
+            "parent_category": "Refurbished",
+            "sub_category": "Window AC",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "MAW14S1YWT/ROA",
+            "name": "Midea 14,000 BTU 115V Smart Window Air Conditioner",
+            "category": "Window AC",
+            "parent_category": "Refurbished",
+            "sub_category": "Window AC",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "RAC-WK0612CRRU/ROA",
+            "name": "Toshiba 6,000 BTU 115-Volt Window Air Conditioner for 250 Sq. Ft. Rooms with Remote",
+            "category": "Window AC",
+            "parent_category": "Refurbished",
+            "sub_category": "Window AC",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/RAC-WK0612CRRU-ROA.png"
+        },
+        {
             "id": "RMW12SQW-B/X",
             "name": "Midea 12,000 BTU Smart Inverter U-Shaped Window Air Conditioner, 35% Energy Savings, Extreme Quiet",
             "category": "Window AC",
@@ -7381,6 +7441,56 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/RMW12SQW-B-X.png"
+        },
+        {
+            "id": "VAW06R1AWT/ROA",
+            "name": "Vissani 115V 6000 BTU Window AC for 250 sq.ft., RB",
+            "category": "Window AC",
+            "parent_category": "Refurbished",
+            "sub_category": "Window AC",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "VAW06R1AWT/XS",
+            "name": "Vissani 115V 6000 BTU Window AC for 250 sq.ft., RB",
+            "category": "Window AC",
+            "parent_category": "Air & Climate Control",
+            "sub_category": "Window AC",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "VAW06R1AWTS/ROA",
+            "name": "Vissani 115V 6000 BTU Window AC for 250 sq.ft., RB",
+            "category": "Window AC",
+            "parent_category": "Refurbished",
+            "sub_category": "Window AC",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "VWCS05CWT/ROA",
+            "name": "Vissani 5000 BTU 3in1 Climate Control Window AC with Remote, RB",
+            "category": "Window AC",
+            "parent_category": "Refurbished",
+            "sub_category": "Window AC",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/VWCS05CWT-ROA.png"
+        },
+        {
+            "id": "VWCS06BWT/ROA",
+            "name": "Vissani 6,000 BTU 115-Volt Window AC with Remote, White, RB",
+            "category": "Window AC",
+            "parent_category": "Refurbished",
+            "sub_category": "Window AC",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/VWCS06BWT-ROA.png"
         },
         {
             "id": "WAW0525CM1W",
