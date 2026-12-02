@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 1, 2026 - 1:15 PM EST",
+    "last_updated": "December 2, 2026 - 1:15 PM EST",
     "publish_pricing": false,
     "items": [
         {
@@ -421,16 +421,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/JB-220B.png"
-        },
-        {
-            "id": "JB-220R",
-            "name": "BRENTWOOD 12 Speed Blender Plastic Jar - Red",
-            "category": "Blenders & Mixers",
-            "parent_category": "Small Kitchen Appliances",
-            "sub_category": "Blenders & Mixers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/JB-220R.png"
         },
         {
             "id": "JB-220W",
@@ -1191,16 +1181,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/E-B5.png"
-        },
-        {
-            "id": "E-B8",
-            "name": "QFX Pro High Power 8\" BT Speaker w/ Lights+Mic",
-            "category": "Bluetooth Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Bluetooth Speakers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/E-B8.png"
         },
         {
             "id": "FBX2202K",
@@ -3583,16 +3563,6 @@
             "image": "images/CBF1-2001-BLK.png"
         },
         {
-            "id": "CBG1-5000-KIT",
-            "name": "Barbasol All in One Men's Travel Grooming Set",
-            "category": "Grooming",
-            "parent_category": "Health & Personal Care",
-            "sub_category": "Grooming",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/CBG1-5000-KIT.png"
-        },
-        {
             "id": "CBH1-4006-SIG",
             "name": "Barbasol PRO Ceramic Cordless Trimmer",
             "category": "Grooming",
@@ -3611,16 +3581,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/CBH1-4007-VTN.png"
-        },
-        {
-            "id": "CBH1-4008-SIG",
-            "name": "Barbasol Rechargeable LED Display T-Blade Trimmer",
-            "category": "Grooming",
-            "parent_category": "Health & Personal Care",
-            "sub_category": "Grooming",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/CBH1-4008-SIG.png"
         },
         {
             "id": "CBK1-6001-TIN",
@@ -4453,16 +4413,6 @@
             "image": "images/MSHC23R6-RBO.png"
         },
         {
-            "id": "NT15-20A/G",
-            "name": "Aikoper Space Heater, 1500W Electric Heater Indoor Portable with Thermostat",
-            "category": "Heaters",
-            "parent_category": "Air & Climate Control",
-            "sub_category": "Heaters",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/NT15-20A-G.png"
-        },
-        {
             "id": "PSH08F1ABB/RBO",
             "name": "Pelonis 1500W 3-Spd Fan Forced Heater, RB, Black",
             "category": "Heaters",
@@ -4551,16 +4501,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/25440PSC.png"
-        },
-        {
-            "id": "BDG-2200",
-            "name": "BRENTWOOD 10.9\" Non-Stick Griddle Pan",
-            "category": "Heating & Cooking",
-            "parent_category": "Small Kitchen Appliances",
-            "sub_category": "Heating & Cooking",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/BDG-2200.png"
         },
         {
             "id": "CE-CG839",
@@ -5473,16 +5413,6 @@
             "image": "images/B20PXP78-A70W.png"
         },
         {
-            "id": "CC-MW7000-BK",
-            "name": "Complete Cuisine 0.7 Cu. Ft. Digital Programmable Microwave, Black",
-            "category": "Microwaves",
-            "parent_category": "Small Kitchen Appliances",
-            "sub_category": "Microwaves",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/CC-MW7000-BK.png"
-        },
-        {
             "id": "DAC08EUB3GDB/XS",
             "name": "Danby 8,000 BTU Window Air Conditioner",
             "category": "Microwaves",
@@ -6333,16 +6263,6 @@
             "image": "images/R-333BT-BLU.png"
         },
         {
-            "id": "R-333BT-RED",
-            "name": "QFX 3 Band Radio FM/AM w/flashlight",
-            "category": "Radios",
-            "parent_category": "Audio",
-            "sub_category": "Radios",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/R-333BT-RED.png"
-        },
-        {
             "id": "R-334BT-BLK",
             "name": "QFX Solar Rechargeable AM/FM/SW BT Radio + Flashlight + Floodlight, Black",
             "category": "Radios",
@@ -6371,16 +6291,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/R-334BT-RED.png"
-        },
-        {
-            "id": "R-34",
-            "name": "QFX Rechargeable Pocket Size AM/FM Radio with LED Flashlight + Earphone",
-            "category": "Radios",
-            "parent_category": "Audio",
-            "sub_category": "Radios",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/R-34.png"
         },
         {
             "id": "RCD5",
