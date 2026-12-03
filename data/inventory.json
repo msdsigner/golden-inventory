@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 2, 2026 - 1:15 PM EST",
+    "last_updated": "December 3, 2026 - 4:03 PM EST",
     "publish_pricing": false,
     "items": [
         {
@@ -683,26 +683,6 @@
             "image": "images/BT-1010-RED.png"
         },
         {
-            "id": "BT-112-BLK",
-            "name": "QFX Portable BT Rechargeable Speaker + Multi-Color LED Party Lights, Black",
-            "category": "Bluetooth Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Bluetooth Speakers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/BT-112-BLK.png"
-        },
-        {
-            "id": "BT-112-BLU",
-            "name": "QFX Portable BT Rechargeable Speaker + Multi-Color LED Party Lights, Blue",
-            "category": "Bluetooth Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Bluetooth Speakers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/BT-112-BLU.png"
-        },
-        {
             "id": "BT-112-RED",
             "name": "QFX Portable BT Rechargeable Speaker + Multi-Color LED Party Lights, Red",
             "category": "Bluetooth Speakers",
@@ -841,16 +821,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/BT-2024-SIL.png"
-        },
-        {
-            "id": "BT-210",
-            "name": "QFX Portable Rechargeable BT Speaker with Multi-Color Party Lights",
-            "category": "Bluetooth Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Bluetooth Speakers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/BT-210.png"
         },
         {
             "id": "BT-220",
@@ -3533,26 +3503,6 @@
             "image": "images/9314-300.png"
         },
         {
-            "id": "9670-1301",
-            "name": "Wahl Groom Pro Head & Total Body Grooming Kit",
-            "category": "Grooming",
-            "parent_category": "Health & Personal Care",
-            "sub_category": "Grooming",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/9670-1301.png"
-        },
-        {
-            "id": "9916-817",
-            "name": "Wahl Beard with Self-Sharpening Carbon Steel Blades",
-            "category": "Grooming",
-            "parent_category": "Health & Personal Care",
-            "sub_category": "Grooming",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/9916-817.png"
-        },
-        {
             "id": "CBF1-2001-BLK",
             "name": "Barbasol Rechargeable Foil Shaver, Pop-up Trimmer, Giftbox",
             "category": "Grooming",
@@ -3571,16 +3521,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/CBH1-4006-SIG.png"
-        },
-        {
-            "id": "CBH1-4007-VTN",
-            "name": "Barbasol Rechargeable Cordless Hair Clipper, SS Blades",
-            "category": "Grooming",
-            "parent_category": "Health & Personal Care",
-            "sub_category": "Grooming",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/CBH1-4007-VTN.png"
         },
         {
             "id": "CBK1-6001-TIN",
@@ -3651,16 +3591,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/CBT1-9000-SIG.png"
-        },
-        {
-            "id": "CXE1-1006-WM1",
-            "name": "Cutting Edge Dual Rotary Travel Shaver",
-            "category": "Grooming",
-            "parent_category": "Health & Personal Care",
-            "sub_category": "Grooming",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/CXE1-1006-WM1.png"
         },
         {
             "id": "CXE1-1008-WM1",
@@ -4223,16 +4153,6 @@
             "image": "images/HPXGX1000.png"
         },
         {
-            "id": "HPXGX175",
-            "name": "Sentry Striker Light-up Gaming Headphone w/ Mic",
-            "category": "Headphones",
-            "parent_category": "Audio",
-            "sub_category": "Headphones",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/HPXGX175.png"
-        },
-        {
             "id": "HPXGX275",
             "name": "Sentry Invader Light-up Gaming Headphone w/ Mic",
             "category": "Headphones",
@@ -4363,6 +4283,96 @@
             "image": "images/5165.png"
         },
         {
+            "id": "BHF136193153ERB/ROA",
+            "name": "Pelonis 23\" Tower Heater RB",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "BNS-15K/ROA",
+            "name": "EZ-Heat Personal Fan Heater, RB",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "DFS-400-01/ROA",
+            "name": "Duraflame Cube Fireplace Heater- Black, RB",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "DFS-400-10/ROA",
+            "name": "Duraflame Cube Fireplace Heater- Gray, RB",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "DFS-400-10/XS",
+            "name": "Duraflame Cube Fireplace Heater- Gray",
+            "category": "Heaters",
+            "parent_category": "Air & Climate Control",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "DFS-400-15/ROA",
+            "name": "Duraflame Cube Fireplace Heater- Red, RB",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "DQ1709/ROA",
+            "name": "Hyper Tough Heavy Duty Multipurpose Utility Heater, RB",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "DQ1709/XS",
+            "name": "Hyper Tough Heavy Duty Multipurpose Utility Heater",
+            "category": "Heaters",
+            "parent_category": "Air & Climate Control",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "FW606-15A/ROA",
+            "name": "EZ-Heat 1500W Milk-House Utility Heater, RB",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "H-3013",
             "name": "Optimus Portable Utility Heater with Thermostat",
             "category": "Heaters",
@@ -4393,6 +4403,16 @@
             "image": "images/MSH20Q3ABB-RBO.png"
         },
         {
+            "id": "MSH20Q3ABB/ROA",
+            "name": "Midea 1500W Electric Quartz Radiant Heater RB - Black ",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "MSH20Q3AWW/RBO",
             "name": "Midea Radiant Quartz Space Heater RB - White",
             "category": "Heaters",
@@ -4401,6 +4421,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/MSH20Q3AWW-RBO.png"
+        },
+        {
+            "id": "MSH20Q3AWW/ROA",
+            "name": "Midea Radiant Quartz Space Heater RB - White",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
             "id": "MSHC23R6/RBO",
@@ -4413,6 +4443,26 @@
             "image": "images/MSHC23R6-RBO.png"
         },
         {
+            "id": "MTDR-06WC/ROA",
+            "name": "EZ-Heat 1500W Deluxe Oil-Filled Radiator Heater, RB",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "PH-19J/ROA",
+            "name": "PELONIS 1500W Ceramic Tower Heater, White - RB",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "PSH08F1ABB/RBO",
             "name": "Pelonis 1500W 3-Spd Fan Forced Heater, RB, Black",
             "category": "Heaters",
@@ -4423,6 +4473,16 @@
             "image": "images/PSH08F1ABB-RBO.png"
         },
         {
+            "id": "PSH08F1ABB/ROA",
+            "name": "Pelonis 1500W 3-Spd Fan Forced Heater, RB, Black",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "PSH08F1AWW/RBO",
             "name": "Pelonis 1500W 3-Spd Fan Forced Heater, RB, White",
             "category": "Heaters",
@@ -4431,6 +4491,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/PSH08F1AWW-RBO.png"
+        },
+        {
+            "id": "PSH08F1AWW/ROA",
+            "name": "Pelonis 1500W 3-Spd Fan Forced Heater, RB, White - RB",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
             "id": "PSH20Q3ABB/RBO",
@@ -4483,6 +4553,16 @@
             "image": "images/WSH0702ABB-RBO.png"
         },
         {
+            "id": "WSH0702ABB/ROA",
+            "name": "Mainstay 1500W Oil Filled Heater RB",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "WSH0702AWW/RBO",
             "name": "Mainstay 1500W Oil Filled Heater RB - White",
             "category": "Heaters",
@@ -4491,6 +4571,56 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/WSH0702AWW-RBO.png"
+        },
+        {
+            "id": "WSH0702AWW/ROA",
+            "name": "Mainstay 1500W Oil Filled Heater RB - White",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "WSH10C2ABB/ROA",
+            "name": "Mainstays 1500W Ceramic Fan-Force Electric Space Heater RB - Black, RB",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "WSH10C2AWW/ROA",
+            "name": "Mainstay 1500W Ceramic Fan Forced Heater RB",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "WSH3-1002-WHT/ROA",
+            "name": "AIWA Oscillating Small Heater, RB",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "WSH3-1004-WHT/ROA",
+            "name": "AIWA Room Heater with Fan Mode, RB",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
             "id": "25440PSC",
@@ -4901,16 +5031,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/MPI-51BK.png"
-        },
-        {
-            "id": "MPI-59W",
-            "name": "BRENTWOOD Non-Stick Steam/Dry, Iron w/ retractable cord, White",
-            "category": "Irons",
-            "parent_category": "Home & Office",
-            "sub_category": "Irons",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/MPI-59W.png"
         },
         {
             "id": "MPI-69BKRG",
@@ -5693,16 +5813,6 @@
             "image": "images/BT-10BL.png"
         },
         {
-            "id": "BT-10R",
-            "name": "QFX Portable Rechargeable BT Bazooka Party Speaker, Red",
-            "category": "Party Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Party Speakers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/BT-10R.png"
-        },
-        {
             "id": "BT-30",
             "name": "QFX Dual 3\u201d Portable Rechargeable BT Party Speaker with LED Party Lights",
             "category": "Party Speakers",
@@ -6361,6 +6471,26 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/32934.png"
+        },
+        {
+            "id": "HLAW0825TW/ROA",
+            "name": "Hisense 8,000 BTU Smart Window Inverter Air Conditioner, RB",
+            "category": "Remotes",
+            "parent_category": "Refurbished",
+            "sub_category": "Remotes",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "MAW08HV1CWT/ROA",
+            "name": "Midea MAW08HV1CWT EasyCool Smart Inverter Air Conditioner Window Unit with Heat, 8,000 BTU, White, RB",
+            "category": "Remotes",
+            "parent_category": "Refurbished",
+            "sub_category": "Remotes",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
             "id": "RCR414BHE1",
@@ -7243,6 +7373,16 @@
             "image": "images/BAB-2438-ROA.png"
         },
         {
+            "id": "CL-RAC05MW-22/ROA",
+            "name": "Cool-Living 5000 BTU Window AC Mechanical 115V - RB",
+            "category": "Window AC",
+            "parent_category": "Refurbished",
+            "sub_category": "Window AC",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "EWR05E",
             "name": "Element 5,000 BTU Window Air Conditioner \u2013 White",
             "category": "Window AC",
@@ -7293,6 +7433,26 @@
             "image": "images/LW5024.png"
         },
         {
+            "id": "LW5024/ROA",
+            "name": "LG 5000 BTU Window AC Mechanical",
+            "category": "Window AC",
+            "parent_category": "Refurbished",
+            "sub_category": "Window AC",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "MAW06R1WWT-T/ROA",
+            "name": "Midea 6,000 BTU 115V Window Air Conditioner with Comfort Sense Remote, up to 250 Sq. ft., White",
+            "category": "Window AC",
+            "parent_category": "Refurbished",
+            "sub_category": "Window AC",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "MAW08S1DWT-T/ROA",
             "name": "Midea 8,000 BTU Smart Window AC",
             "category": "Window AC",
@@ -7301,6 +7461,36 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "MAW08S1YWT/ROA",
+            "name": "Midea Cadmus 350-sq ft Window Air Conditioner with Remote (8000-BTU) ENERGY STAR Wi-Fi enabled, RB",
+            "category": "Window AC",
+            "parent_category": "Refurbished",
+            "sub_category": "Window AC",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/MAW08S1YWT-ROA.png"
+        },
+        {
+            "id": "MAW10S1DWBL-T/ROA",
+            "name": "Midea 10,000 BTU 115V Smart Window Air Conditioner with Comfort Sense Remote, Black, RB",
+            "category": "Window AC",
+            "parent_category": "Refurbished",
+            "sub_category": "Window AC",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "MAW12AV1QWT",
+            "name": "Midea 12,000 BTU DOE U-Shaped Smart Window Air Conditioner, for spaces up to 550 sq. ft.",
+            "category": "Window AC",
+            "parent_category": "Air & Climate Control",
+            "sub_category": "Window AC",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/MAW12AV1QWT.png"
         },
         {
             "id": "MAW12AV1QWT-C/ROA",
@@ -7325,6 +7515,16 @@
         {
             "id": "MAW14S1YWT/ROA",
             "name": "Midea 14,000 BTU 115V Smart Window Air Conditioner",
+            "category": "Window AC",
+            "parent_category": "Refurbished",
+            "sub_category": "Window AC",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "RAC-WK0512CMRU/ROA",
+            "name": "Toshiba 5000BTU Mechanical Window Air Conditioner, RB",
             "category": "Window AC",
             "parent_category": "Refurbished",
             "sub_category": "Window AC",
@@ -7401,6 +7601,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/VWCS06BWT-ROA.png"
+        },
+        {
+            "id": "W8W92-B4/ROA",
+            "name": "TCL 8000 BTU Smart Wi Fi Window AC, Remote Black",
+            "category": "Window AC",
+            "parent_category": "Refurbished",
+            "sub_category": "Window AC",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/W8W92-B4-ROA.png"
         },
         {
             "id": "WAW0525CM1W",
