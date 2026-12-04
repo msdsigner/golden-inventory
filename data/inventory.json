@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 3, 2026 - 4:03 PM EST",
+    "last_updated": "December 4, 2026 - 1:15 PM EST",
     "publish_pricing": false,
     "items": [
         {
@@ -681,6 +681,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/BT-1010-RED.png"
+        },
+        {
+            "id": "BT-112-BLK",
+            "name": "QFX Portable BT Rechargeable Speaker + Multi-Color LED Party Lights, Black",
+            "category": "Bluetooth Speakers",
+            "parent_category": "Audio",
+            "sub_category": "Bluetooth Speakers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/BT-112-BLK.png"
         },
         {
             "id": "BT-112-RED",
@@ -3503,6 +3513,16 @@
             "image": "images/9314-300.png"
         },
         {
+            "id": "9916-817",
+            "name": "Wahl Beard with Self-Sharpening Carbon Steel Blades",
+            "category": "Grooming",
+            "parent_category": "Health & Personal Care",
+            "sub_category": "Grooming",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/9916-817.png"
+        },
+        {
             "id": "CBF1-2001-BLK",
             "name": "Barbasol Rechargeable Foil Shaver, Pop-up Trimmer, Giftbox",
             "category": "Grooming",
@@ -3521,6 +3541,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/CBH1-4006-SIG.png"
+        },
+        {
+            "id": "CBH1-4007-VTN",
+            "name": "Barbasol Rechargeable Cordless Hair Clipper, SS Blades",
+            "category": "Grooming",
+            "parent_category": "Health & Personal Care",
+            "sub_category": "Grooming",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/CBH1-4007-VTN.png"
         },
         {
             "id": "CBK1-6001-TIN",
@@ -4317,16 +4347,6 @@
             "name": "Duraflame Cube Fireplace Heater- Gray, RB",
             "category": "Heaters",
             "parent_category": "Refurbished",
-            "sub_category": "Heaters",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
-        },
-        {
-            "id": "DFS-400-10/XS",
-            "name": "Duraflame Cube Fireplace Heater- Gray",
-            "category": "Heaters",
-            "parent_category": "Air & Climate Control",
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
@@ -7661,6 +7681,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/CK-CB26GR.png"
+        },
+        {
+            "id": "HBC164N6SS",
+            "name": "Hisense 5.4 Cu. Ft. Beverage Cooler",
+            "category": "Major Appliances",
+            "parent_category": "Major Appliances",
+            "sub_category": "Wine & Beverage Coolers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         }
     ]
 }
