@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 7, 2026 - 10:20 AM EST",
+    "last_updated": "December 7, 2026 - 1:14 PM EST",
     "publish_pricing": false,
     "items": [
         {
@@ -6413,16 +6413,6 @@
             "image": "images/R-333BT-BLK.png"
         },
         {
-            "id": "R-333BT-BLU",
-            "name": "QFX 3 Band Radio FM/AM w/flashlight",
-            "category": "Radios",
-            "parent_category": "Audio",
-            "sub_category": "Radios",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/R-333BT-BLU.png"
-        },
-        {
             "id": "R-334BT-BLK",
             "name": "QFX Solar Rechargeable AM/FM/SW BT Radio + Flashlight + Floodlight, Black",
             "category": "Radios",
@@ -6453,16 +6443,6 @@
             "image": "images/R-334BT-RED.png"
         },
         {
-            "id": "RCD5",
-            "name": "RCA digital Clock Radio",
-            "category": "Radios",
-            "parent_category": "Audio",
-            "sub_category": "Radios",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/RCD5.png"
-        },
-        {
             "id": "RETRO-10",
             "name": "QFX Retro Radio AM/FM",
             "category": "Radios",
@@ -6471,16 +6451,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/RETRO-10.png"
-        },
-        {
-            "id": "RETRO-15",
-            "name": "QFX Solar Rechargeable 3 Band BT Radio with Phone Charge + LED Flashlight",
-            "category": "Radios",
-            "parent_category": "Audio",
-            "sub_category": "Radios",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/RETRO-15.png"
         },
         {
             "id": "RX-3",
