@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 7, 2026 - 1:14 PM EST",
+    "last_updated": "December 7, 2026 - 2:14 PM EST",
     "publish_pricing": false,
     "items": [
         {
@@ -4380,7 +4380,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/DQ1709-XS.png"
         },
         {
             "id": "FW606-15A/ROA",
@@ -4430,7 +4430,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MSH20Q3ABB-ROA.png"
         },
         {
             "id": "MSH20Q3AWW/RBO",
@@ -4450,7 +4450,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MSH20Q3AWW-ROA.png"
         },
         {
             "id": "MSHC23R6/RBO",
@@ -4510,7 +4510,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/PSH08F1ABB-ROA.png"
         },
         {
             "id": "PSH08F1AWW/RBO",
@@ -4590,7 +4590,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/WSH0702ABB-ROA.png"
         },
         {
             "id": "WSH0702AWW/RBO",
@@ -6600,7 +6600,7 @@
             "sub_category": "Remotes",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/WK1515CWRU-ROA.png"
         },
         {
             "id": "CE23201",
@@ -7480,7 +7480,7 @@
             "sub_category": "Window AC",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MAW08S1DWT-T-ROA.png"
         },
         {
             "id": "MAW08S1YWT/ROA",
@@ -7520,7 +7520,7 @@
             "sub_category": "Window AC",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MAW12AV1QWT-C-ROA.png"
         },
         {
             "id": "MAW14RV1CWT/ROA",
@@ -7530,7 +7530,7 @@
             "sub_category": "Window AC",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MAW14RV1CWT-ROA.png"
         },
         {
             "id": "MAW14S1YWT/ROA",
@@ -7540,7 +7540,7 @@
             "sub_category": "Window AC",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MAW14S1YWT-ROA.png"
         },
         {
             "id": "RAC-WK0512CMRU/ROA",
@@ -7580,7 +7580,7 @@
             "sub_category": "Window AC",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/VAW06R1AWT-ROA.png"
         },
         {
             "id": "VAW06R1AWT/XS",
@@ -7690,7 +7690,7 @@
             "sub_category": "Wine & Beverage Coolers",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/HBC164N6SS.png"
         }
     ]
 }
