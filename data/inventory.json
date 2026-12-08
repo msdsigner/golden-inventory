@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 8, 2026 - 9:23 AM EST",
+    "last_updated": "December 8, 2026 - 1:15 PM EST",
     "publish_pricing": false,
     "items": [
         {
@@ -1081,16 +1081,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/HPXSPBTRGB.png"
-        },
-        {
-            "id": "KB-85R",
-            "name": "Dolphin Portable 8\" Karaoke Speaker w/ Tablet",
-            "category": "Bluetooth Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Bluetooth Speakers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/KB-85R.png"
         },
         {
             "id": "KP-500",
@@ -4531,6 +4521,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/WPB500-BLK.png"
+        },
+        {
+            "id": "B20PXP78-A70B",
+            "name": "GOLDEN 0.7 CF Microwave 700W - Black",
+            "category": "Microwaves",
+            "parent_category": "Small Kitchen Appliances",
+            "sub_category": "Microwaves",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/B20PXP78-A70B.png"
         },
         {
             "id": "B20PXP78-A70W",
