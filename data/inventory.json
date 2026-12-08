@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 7, 2026 - 2:25 PM EST",
+    "last_updated": "December 8, 2026 - 9:23 AM EST",
     "publish_pricing": false,
     "items": [
         {
@@ -393,16 +393,6 @@
             "image": "images/JB-920W.png"
         },
         {
-            "id": "JBS-1000BK",
-            "name": "BRENTWOOD Select Professional Smart Blender w/ 1000w Ice Crushing Power, Large 8.5-Cup Plastic Jar, SS Blades, Black",
-            "category": "Blenders & Mixers",
-            "parent_category": "Small Kitchen Appliances",
-            "sub_category": "Blenders & Mixers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/JBS-1000BK.png"
-        },
-        {
             "id": "JBS-500BK",
             "name": "BRENTWOOD Select 10-Spd Countertop Blender w/ Pulse Button, 5.3-Cup Glass Jar, SS Blades, Black",
             "category": "Blenders & Mixers",
@@ -651,16 +641,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/BT-1956-BLU.png"
-        },
-        {
-            "id": "BT-1956-RED",
-            "name": "QFX Bluetooth 1956 Pickup Truck Replica Speaker, 3-inch Speakers, Red",
-            "category": "Bluetooth Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Bluetooth Speakers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/BT-1956-RED.png"
         },
         {
             "id": "BT-1985-BLK",
@@ -1133,16 +1113,6 @@
             "image": "images/LX-30-BLK.png"
         },
         {
-            "id": "LX-30-CAMO",
-            "name": "Dolphin Portable Boombox BT Speaker, Camo",
-            "category": "Bluetooth Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Bluetooth Speakers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/LX-30-CAMO.png"
-        },
-        {
             "id": "MD565-BLK",
             "name": "YAT Dog Woof Speaker - Black",
             "category": "Bluetooth Speakers",
@@ -1411,16 +1381,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/SBX1530K.png"
-        },
-        {
-            "id": "SBX360K",
-            "name": "Fisher Encore PRO Wireless LED Boombox",
-            "category": "Bluetooth Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Bluetooth Speakers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/SBX360K.png"
         },
         {
             "id": "SP-1500RBT",
@@ -2903,16 +2863,6 @@
             "image": "images/CH-1502.png"
         },
         {
-            "id": "FP-549W",
-            "name": "BRENTWOOD 2-Speed Food Processor, White",
-            "category": "Food Processors",
-            "parent_category": "Small Kitchen Appliances",
-            "sub_category": "Food Processors",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/FP-549W.png"
-        },
-        {
             "id": "FP-581",
             "name": "BRENTWOOD Select 12-Cup Food Processor, SS",
             "category": "Food Processors",
@@ -3763,16 +3713,6 @@
             "image": "images/MSHC23R6-RBO.png"
         },
         {
-            "id": "PSH08F1ABB/ROA",
-            "name": "Pelonis 1500W 3-Spd Fan Forced Heater, RB, Black",
-            "category": "Heaters",
-            "parent_category": "Refurbished",
-            "sub_category": "Heaters",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/PSH08F1ABB-ROA.png"
-        },
-        {
             "id": "PSH20Q3AWW/RBO",
             "name": "Pelonis Quartz Heater 1500W RB",
             "category": "Heaters",
@@ -4593,16 +4533,6 @@
             "image": "images/WPB500-BLK.png"
         },
         {
-            "id": "B20PXP78-A70B",
-            "name": "GOLDEN 0.7 CF Microwave 700W - Black",
-            "category": "Microwaves",
-            "parent_category": "Small Kitchen Appliances",
-            "sub_category": "Microwaves",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/B20PXP78-A70B.png"
-        },
-        {
             "id": "B20PXP78-A70W",
             "name": "GOLDEN 0.7 CF Microwave 700W - White",
             "category": "Microwaves",
@@ -5071,16 +5001,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/VPMS05BWT.png"
-        },
-        {
-            "id": "FPB2225K",
-            "name": "Fisher 20,000 MAH Power Bank with Built-in Cables, Black",
-            "category": "Power Banks",
-            "parent_category": "Electronics",
-            "sub_category": "Power Banks",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/FPB2225K.png"
         },
         {
             "id": "FWPB502K",
