@@ -1,17 +1,7 @@
 {
-    "last_updated": "December 9, 2026 - 1:15 PM EST",
+    "last_updated": "December 10, 2026 - 1:14 PM EST",
     "publish_pricing": false,
     "items": [
-        {
-            "id": "AF-202BKC",
-            "name": "BRENTWOOD 2.0 AIR Fryer, Copper",
-            "category": "Air Fryers",
-            "parent_category": "Small Kitchen Appliances",
-            "sub_category": "Air Fryers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/AF-202BKC.png"
-        },
         {
             "id": "AF-2400SI",
             "name": "Brentwood 24-Qt Convection Air Fryer Toaster Oven, Silver",
@@ -453,16 +443,6 @@
             "image": "images/WBL1-1010-BLK.png"
         },
         {
-            "id": "WBL1-1010-WHT",
-            "name": "AIWA 5-Speed Hand Mixer, White",
-            "category": "Blenders & Mixers",
-            "parent_category": "Small Kitchen Appliances",
-            "sub_category": "Blenders & Mixers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/WBL1-1010-WHT.png"
-        },
-        {
             "id": "250BX210K",
             "name": "Fisher Wireless Portable Speaker / FM Radio",
             "category": "Bluetooth Speakers",
@@ -791,16 +771,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/BT-70.png"
-        },
-        {
-            "id": "BT-8",
-            "name": "QFX 8\" Portable BT Speaker w/ Wired Mic",
-            "category": "Bluetooth Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Bluetooth Speakers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/BT-8.png"
         },
         {
             "id": "BT-9",
@@ -1363,16 +1333,6 @@
             "image": "images/SBX1530K.png"
         },
         {
-            "id": "SP-1500RBT",
-            "name": "Dolphin Party Speaker",
-            "category": "Bluetooth Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Bluetooth Speakers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/SP-1500RBT.png"
-        },
-        {
             "id": "SP-2100RBT",
             "name": "Dolphin BT Spkr Dual 10\" w/ USB Port, LED & Radio",
             "category": "Bluetooth Speakers",
@@ -1541,6 +1501,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/XL-2120.png"
+        },
+        {
+            "id": "XL-4120",
+            "name": "Dolphin Quad 12\" Event Speaker w/ Android Tab",
+            "category": "Bluetooth Speakers",
+            "parent_category": "Audio",
+            "sub_category": "Bluetooth Speakers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/XL-4120.png"
         },
         {
             "id": "EPB-3002",
@@ -1881,16 +1851,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/CG-158W.png"
-        },
-        {
-            "id": "CTS-1000",
-            "name": "BRENTWOOD 34oz Vacuum SS Coffee Carafe",
-            "category": "Coffee & Tea",
-            "parent_category": "Small Kitchen Appliances",
-            "sub_category": "Coffee & Tea",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/CTS-1000.png"
         },
         {
             "id": "GF-P1549-1042-RBO",
@@ -2883,16 +2843,6 @@
             "image": "images/MC-102W.png"
         },
         {
-            "id": "MC-109W",
-            "name": "BRENTWOOD Mini Food Chopper - White",
-            "category": "Food Processors",
-            "parent_category": "Small Kitchen Appliances",
-            "sub_category": "Food Processors",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/MC-109W.png"
-        },
-        {
             "id": "MG-400BK",
             "name": "BRENTWOOD Electric Meat Grinder 400W, Black",
             "category": "Food Processors",
@@ -3753,16 +3703,6 @@
             "image": "images/CE-CG839.png"
         },
         {
-            "id": "DF-730S",
-            "name": "BRENTWOOD 1500w 3L / 12-Cup Electric SS Deep Fryer with Removable Basket",
-            "category": "Heating & Cooking",
-            "parent_category": "Small Kitchen Appliances",
-            "sub_category": "Heating & Cooking",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/DF-730S.png"
-        },
-        {
             "id": "DMO01001",
             "name": "Marc's On The Grill - Folding Charcoal Grill, Black",
             "category": "Heating & Cooking",
@@ -3901,16 +3841,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/TS-120.png"
-        },
-        {
-            "id": "TS-124R",
-            "name": "Brentwood 12\" Non-Stick Pizza Maker and Grill with Timer, Red",
-            "category": "Heating & Cooking",
-            "parent_category": "Small Kitchen Appliances",
-            "sub_category": "Heating & Cooking",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/TS-124R.png"
         },
         {
             "id": "TS-127",
@@ -4063,16 +3993,6 @@
             "image": "images/CE-IR941.png"
         },
         {
-            "id": "IM-36CR",
-            "name": "Impress Cord Reel Iron - NS/SPR/BST",
-            "category": "Irons",
-            "parent_category": "Home & Office",
-            "sub_category": "Irons",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/IM-36CR.png"
-        },
-        {
             "id": "MPI-51BK",
             "name": "BRENTWOOD Non-Stick Steam Iron w/ 8ft Cord",
             "category": "Irons",
@@ -4081,16 +4001,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/MPI-51BK.png"
-        },
-        {
-            "id": "MPI-69BKRG",
-            "name": "Brentwood Non-Stick Steam Iron with Temp. Dial, Spray, & Self-Cleaning Functions, Black Rose Gold",
-            "category": "Irons",
-            "parent_category": "Home & Office",
-            "sub_category": "Irons",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/MPI-69BKRG.png"
         },
         {
             "id": "TS-1045BK",
@@ -4211,16 +4121,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/MS81-020-100-52.png"
-        },
-        {
-            "id": "TS-1002",
-            "name": "Brentwood Knife and Tool Sharpener - Blk",
-            "category": "Knife Sharpeners",
-            "parent_category": "Small Kitchen Appliances",
-            "sub_category": "Knife Sharpeners",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/TS-1002.png"
         },
         {
             "id": "BWDS",
@@ -5091,16 +4991,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/R-16.png"
-        },
-        {
-            "id": "R-333BT-BLK",
-            "name": "QFX 3 Band Radio FM/AM w/flashlight",
-            "category": "Radios",
-            "parent_category": "Audio",
-            "sub_category": "Radios",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/R-333BT-BLK.png"
         },
         {
             "id": "R-334BT-BLK",
