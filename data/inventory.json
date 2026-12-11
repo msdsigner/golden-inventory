@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 10, 2026 - 1:14 PM EST",
+    "last_updated": "December 11, 2026 - 1:15 PM EST",
     "publish_pricing": false,
     "items": [
         {
@@ -41,16 +41,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/HAP9435B.png"
-        },
-        {
-            "id": "CR1860D",
-            "name": "Borne Digital AM/FM Clock Radio w/ AUX-in",
-            "category": "Alarm Clocks",
-            "parent_category": "Home & Office",
-            "sub_category": "Alarm Clocks",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/CR1860D.png"
         },
         {
             "id": "HPXSPBT14",
@@ -451,16 +441,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/250BX210K.png"
-        },
-        {
-            "id": "A6CLUB-BLU",
-            "name": "WORRYFREE 200W Wireless Party BT Speaker with One Microphone, Blue",
-            "category": "Bluetooth Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Bluetooth Speakers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/A6CLUB-BLU.png"
         },
         {
             "id": "ABX-1220R",
@@ -3703,6 +3683,16 @@
             "image": "images/CE-CG839.png"
         },
         {
+            "id": "DF-730S",
+            "name": "BRENTWOOD 1500w 3L / 12-Cup Electric SS Deep Fryer with Removable Basket",
+            "category": "Heating & Cooking",
+            "parent_category": "Small Kitchen Appliances",
+            "sub_category": "Heating & Cooking",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/DF-730S.png"
+        },
+        {
             "id": "DMO01001",
             "name": "Marc's On The Grill - Folding Charcoal Grill, Black",
             "category": "Heating & Cooking",
@@ -4773,16 +4763,6 @@
             "image": "images/CS5129.png"
         },
         {
-            "id": "CS5129-2",
-            "name": "VTech 2 Handset Cordless Phone System with Caller ID/Call Waiting",
-            "category": "Phones",
-            "parent_category": "Electronics",
-            "sub_category": "Phones",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/CS5129-2.png"
-        },
-        {
             "id": "MAP05S1AWT",
             "name": "Midea 5,000 BTU DOE Smart Portable Air Conditioner, for spaces up to 150 sq. ft.",
             "category": "Portable AC",
@@ -4981,16 +4961,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/ER-7002-RD.png"
-        },
-        {
-            "id": "R-16",
-            "name": "QFX Portable Rechargeable BT AM/FM Radio + USB/TF Music Player, Black",
-            "category": "Radios",
-            "parent_category": "Audio",
-            "sub_category": "Radios",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/R-16.png"
         },
         {
             "id": "R-334BT-BLK",
