@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 14, 2026 - 11:05 AM EST",
+    "last_updated": "December 14, 2026 - 1:14 PM EST",
     "publish_pricing": false,
     "items": [
         {
@@ -4251,16 +4251,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/MG-1-RED.png"
-        },
-        {
-            "id": "M-106-SIL",
-            "name": "QFX Cardioid Dynamic Microphone + 10Ft Microphone Cable, Silver",
-            "category": "Microphones",
-            "parent_category": "Audio",
-            "sub_category": "Microphones",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/M-106-SIL.png"
         },
         {
             "id": "M-336",
