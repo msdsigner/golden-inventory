@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 11, 2026 - 1:15 PM EST",
+    "last_updated": "December 14, 2026 - 11:05 AM EST",
     "publish_pricing": false,
     "items": [
         {
@@ -471,6 +471,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/ABX-160R.png"
+        },
+        {
+            "id": "ABX-214R",
+            "name": "Audiobox Dual 12\" Portable PA Speaker",
+            "category": "Bluetooth Speakers",
+            "parent_category": "Audio",
+            "sub_category": "Bluetooth Speakers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/ABX-214R.png"
         },
         {
             "id": "ABX-810R",
@@ -1581,16 +1591,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/SCR-75-BLK.png"
-        },
-        {
-            "id": "CD-60R",
-            "name": "Jensen Portable CD Player w/ Bass Boost",
-            "category": "CD Players",
-            "parent_category": "Electronics",
-            "sub_category": "CD Players",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/CD-60R.png"
         },
         {
             "id": "VH26HHR",
