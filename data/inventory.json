@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 14, 2026 - 1:14 PM EST",
+    "last_updated": "December 15, 2026 - 1:58 PM EST",
     "publish_pricing": false,
     "items": [
         {
@@ -1503,26 +1503,6 @@
             "image": "images/XL-4120.png"
         },
         {
-            "id": "EPB-3002",
-            "name": "Emerson BT Boombox cass-AM/FM-CD-MP3",
-            "category": "Boombox",
-            "parent_category": "Audio",
-            "sub_category": "Boombox",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/EPB-3002.png"
-        },
-        {
-            "id": "J-230BT-BLK",
-            "name": "QFX Radio Cassette Recorder - Black",
-            "category": "Boombox",
-            "parent_category": "Audio",
-            "sub_category": "Boombox",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/J-230BT-BLK.png"
-        },
-        {
             "id": "J-230BT-BLU",
             "name": "QFX Radio Cassette Recorder - Blue",
             "category": "Boombox",
@@ -1531,16 +1511,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/J-230BT-BLU.png"
-        },
-        {
-            "id": "J-250BT-BLK",
-            "name": "QFX Portable CD Player and Cassette Recorder BT + AM/FM Radio Boombox, Black",
-            "category": "Boombox",
-            "parent_category": "Audio",
-            "sub_category": "Boombox",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/J-250BT-BLK.png"
         },
         {
             "id": "J-290BT-BLK",
@@ -3543,6 +3513,16 @@
             "image": "images/5165.png"
         },
         {
+            "id": "BHF136193153ERB/ROA",
+            "name": "Pelonis 23\" Tower Heater RB",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "DQ1709/XS",
             "name": "Hyper Tough Heavy Duty Multipurpose Utility Heater",
             "category": "Heaters",
@@ -3583,16 +3563,6 @@
             "image": "images/MSH20Q3ABB-ROA.png"
         },
         {
-            "id": "MSH20Q3AWW/RBO",
-            "name": "Midea Radiant Quartz Space Heater RB - White",
-            "category": "Heaters",
-            "parent_category": "Refurbished",
-            "sub_category": "Heaters",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/MSH20Q3AWW-RBO.png"
-        },
-        {
             "id": "MSH20Q3AWW/ROA",
             "name": "Midea Radiant Quartz Space Heater RB - White",
             "category": "Heaters",
@@ -3611,6 +3581,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/MSHC23R6-RBO.png"
+        },
+        {
+            "id": "MSHC23R6/ROA",
+            "name": "Midea 23\" Tower Dual-Flex Heater w/ Remote, RB",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
             "id": "PSH20Q3AWW/RBO",
@@ -3913,16 +3893,6 @@
             "image": "images/TS-643BK.png"
         },
         {
-            "id": "TS-651",
-            "name": "BRENTWOOD Panini Maker - SS",
-            "category": "Heating & Cooking",
-            "parent_category": "Small Kitchen Appliances",
-            "sub_category": "Heating & Cooking",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/TS-651.png"
-        },
-        {
             "id": "TS-810",
             "name": "BRENTWOOD Electric Griddle w/ Ceramic Non-Stick, Adjustable Temperature, & Cool Touch Handles",
             "category": "Heating & Cooking",
@@ -4071,16 +4041,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/J-28BK.png"
-        },
-        {
-            "id": "JC-452B",
-            "name": "BRENTWOOD 2 Speed Juice Extractor, Black",
-            "category": "Juicers",
-            "parent_category": "Small Kitchen Appliances",
-            "sub_category": "Juicers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/JC-452B.png"
         },
         {
             "id": "JC-452W",
@@ -4563,16 +4523,6 @@
             "image": "images/VP-109-BLK.png"
         },
         {
-            "id": "BT-10BL",
-            "name": "QFX Portable Rechargeable BT Bazooka Party Speaker, Blue",
-            "category": "Party Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Party Speakers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/BT-10BL.png"
-        },
-        {
             "id": "BT-30",
             "name": "QFX Dual 3\u201d Portable Rechargeable BT Party Speaker with LED Party Lights",
             "category": "Party Speakers",
@@ -4731,16 +4681,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/TMS-1560.png"
-        },
-        {
-            "id": "CS5119",
-            "name": "VTech DECT 6.0 Cordless Phone W/Call Wait",
-            "category": "Phones",
-            "parent_category": "Electronics",
-            "sub_category": "Phones",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/CS5119.png"
         },
         {
             "id": "CS5129",
@@ -5433,16 +5373,6 @@
             "image": "images/SM-720-8318A.png"
         },
         {
-            "id": "SM-720-8532",
-            "name": "Emerald Full Motion Wall Mount 26-70\" TV's",
-            "category": "TV Wall Mounts",
-            "parent_category": "Home & Office",
-            "sub_category": "TV Wall Mounts",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/SM-720-8532.png"
-        },
-        {
             "id": "SM-720-8550",
             "name": "Emerald Full Motion Wall Mount 26\" to 70\" TV's",
             "category": "TV Wall Mounts",
@@ -5791,16 +5721,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/MAW14S1YWT-ROA.png"
-        },
-        {
-            "id": "RMW12SQW-B/X",
-            "name": "Midea 12,000 BTU Smart Inverter U-Shaped Window Air Conditioner, 35% Energy Savings, Extreme Quiet",
-            "category": "Window AC",
-            "parent_category": "Air & Climate Control",
-            "sub_category": "Window AC",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/RMW12SQW-B-X.png"
         },
         {
             "id": "VAW06R1AWT/ROA",
