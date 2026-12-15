@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 15, 2026 - 2:03 PM EST",
+    "last_updated": "December 15, 2026 - 6:29 PM EST",
     "publish_pricing": false,
     "items": [
         {
@@ -621,16 +621,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/BT-1985-BLU.png"
-        },
-        {
-            "id": "BT-2024-BLK",
-            "name": "QFX Retro Truck Dual 2\u201d BT Speaker with Bass Radiator and On-The-Go LED Lights, Black",
-            "category": "Bluetooth Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Bluetooth Speakers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/BT-2024-BLK.png"
         },
         {
             "id": "BT-2024-SIL",
@@ -3520,7 +3510,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/BHF136193153ERB-ROA.png"
         },
         {
             "id": "DQ1709/XS",
@@ -3590,7 +3580,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MSHC23R6-ROA.png"
         },
         {
             "id": "PSH20Q3AWW/RBO",
@@ -4333,16 +4323,6 @@
             "image": "images/MCX21.png"
         },
         {
-            "id": "MPH-20",
-            "name": "Audiobox PRO Wireless Microphone x 2",
-            "category": "Microphones",
-            "parent_category": "Audio",
-            "sub_category": "Microphones",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/MPH-20.png"
-        },
-        {
             "id": "WPB500-BLK",
             "name": "WORRYFREE 100W Portable BT Party Speaker with Two Microphones RGB Lights",
             "category": "Microphones",
@@ -4861,16 +4841,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/1949.png"
-        },
-        {
-            "id": "HPNPRMN1",
-            "name": "Sentry Mini Projector with Speaker and Remote",
-            "category": "Projectors",
-            "parent_category": "Electronics",
-            "sub_category": "Projectors",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/HPNPRMN1.png"
         },
         {
             "id": "ER-7002-BL",
