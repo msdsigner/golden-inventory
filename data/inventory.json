@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 16, 2026 - 11:44 AM EST",
+    "last_updated": "December 16, 2026 - 1:14 PM EST",
     "publish_pricing": false,
     "items": [
         {
@@ -1061,16 +1061,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/E-1500.png"
-        },
-        {
-            "id": "E-B5",
-            "name": "QFX PRO HIGH POWER PARTY PA SPEAKER DUAL 15\"",
-            "category": "Bluetooth Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Bluetooth Speakers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/E-B5.png"
         },
         {
             "id": "FBX2202K",
