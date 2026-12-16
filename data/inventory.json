@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 16, 2026 - 1:14 PM EST",
+    "last_updated": "December 16, 2026 - 3:41 PM EST",
     "publish_pricing": false,
     "items": [
         {
@@ -61,16 +61,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/HPXSPBT14.png"
-        },
-        {
-            "id": "RC551",
-            "name": "RCA Digital Radio Alarm Clock",
-            "category": "Alarm Clocks",
-            "parent_category": "Home & Office",
-            "sub_category": "Alarm Clocks",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/RC551.png"
         },
         {
             "id": "ANT-100",
@@ -2773,16 +2763,6 @@
             "image": "images/HPXBT985.png"
         },
         {
-            "id": "HPXBT999BK",
-            "name": "Sentry True Wireless Sport Earbuds, Blk",
-            "category": "Earphones",
-            "parent_category": "Audio",
-            "sub_category": "Earphones",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/HPXBT999BK.png"
-        },
-        {
             "id": "HPXBTA105",
             "name": "Sentry Noise Active Canceling Wireless Earbuds",
             "category": "Earphones",
@@ -3403,16 +3383,6 @@
             "image": "images/CBT1-3007-BLY.png"
         },
         {
-            "id": "CBT1-6002-SLV",
-            "name": "Barbasol T-Blade Trimmer",
-            "category": "Grooming",
-            "parent_category": "Health & Personal Care",
-            "sub_category": "Grooming",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/CBT1-6002-SLV.png"
-        },
-        {
             "id": "CBT1-7001-SIG",
             "name": "Barbasol Vacuum lcd Beard Trimmer, Rechargeable, Adjustable Settings, Blk",
             "category": "Grooming",
@@ -3421,16 +3391,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/CBT1-7001-SIG.png"
-        },
-        {
-            "id": "CBT1-9000-SIG",
-            "name": "Barbasol LCD Head Shaver",
-            "category": "Grooming",
-            "parent_category": "Health & Personal Care",
-            "sub_category": "Grooming",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/CBT1-9000-SIG.png"
         },
         {
             "id": "CXE1-1008-WM1",
@@ -4110,7 +4070,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/BNS-15K-ROA.png"
         },
         {
             "id": "DFS-400-01/ROA",
@@ -4120,7 +4080,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/DFS-400-01-ROA.png"
         },
         {
             "id": "DFS-400-10/ROA",
@@ -4130,7 +4090,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/DFS-400-10-ROA.png"
         },
         {
             "id": "DFS-400-15/ROA",
@@ -4140,7 +4100,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/DFS-400-15-ROA.png"
         },
         {
             "id": "DQ1709/ROA",
@@ -4150,7 +4110,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/DQ1709-ROA.png"
         },
         {
             "id": "DQ1709/XS",
@@ -4170,7 +4130,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/FW606-15A-ROA.png"
         },
         {
             "id": "H-3013",
@@ -4270,7 +4230,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MTDR-06WC-ROA.png"
         },
         {
             "id": "NT15-20A/G",
@@ -4290,7 +4250,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/PH-19J-ROA.png"
         },
         {
             "id": "PSH08F1ABB/RBO",
@@ -4320,7 +4280,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/PSH08F1AWW-ROA.png"
         },
         {
             "id": "PSH20Q3ABB/RBO",
@@ -4430,7 +4390,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/WSH3-1002-WHT-ROA.png"
         },
         {
             "id": "WSH3-1004-WHT/ROA",
@@ -4440,7 +4400,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/WSH3-1004-WHT-ROA.png"
         },
         {
             "id": "25440PSC",
@@ -5903,16 +5863,6 @@
             "image": "images/FPB2225K.png"
         },
         {
-            "id": "FWPB502K",
-            "name": "Fisher 5,000 mAh Megaplus PRO Charge, Black",
-            "category": "Power Banks",
-            "parent_category": "Electronics",
-            "sub_category": "Power Banks",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/FWPB502K.png"
-        },
-        {
             "id": "FWPB502W",
             "name": "Fisher 5,000 mAh Megaplus PRO Charge, White",
             "category": "Power Banks",
@@ -5921,26 +5871,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/FWPB502W.png"
-        },
-        {
-            "id": "PTB-150-BLK",
-            "name": "Techbro 5000mAh MagSafe Power Bank, Black",
-            "category": "Power Banks",
-            "parent_category": "Electronics",
-            "sub_category": "Power Banks",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/PTB-150-BLK.png"
-        },
-        {
-            "id": "PTB-150-WHT",
-            "name": "Techbro 5000mAh MagSafe Power Bank, White",
-            "category": "Power Banks",
-            "parent_category": "Electronics",
-            "sub_category": "Power Banks",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/PTB-150-WHT.png"
         },
         {
             "id": "VPUR1011-WHT-ST",
@@ -6053,16 +5983,6 @@
             "image": "images/RCD5.png"
         },
         {
-            "id": "RX-3",
-            "name": "Audiobox AM/FM/SW Radio",
-            "category": "Radios",
-            "parent_category": "Audio",
-            "sub_category": "Radios",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/RX-3.png"
-        },
-        {
             "id": "BC 40",
             "name": "A Energy Compact Refrigerator 1.4 CF, White",
             "category": "Major Appliances",
@@ -6100,7 +6020,7 @@
             "sub_category": "Remotes",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/HLAW0825TW-ROA.png"
         },
         {
             "id": "MAW08HV1CWT/ROA",
@@ -6110,7 +6030,7 @@
             "sub_category": "Remotes",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MAW08HV1CWT-ROA.png"
         },
         {
             "id": "RCR504BE",
@@ -6211,16 +6131,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/CE23219.png"
-        },
-        {
-            "id": "IM-409S",
-            "name": "Better Chef 10/20-Cup Rice Cooker with Steamer",
-            "category": "Rice Cookers",
-            "parent_category": "Small Kitchen Appliances",
-            "sub_category": "Rice Cookers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/IM-409S.png"
         },
         {
             "id": "IM-4110CR",
@@ -7040,7 +6950,7 @@
             "sub_category": "Window AC",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MAW06R1WWT-T-ROA.png"
         },
         {
             "id": "MAW08S1DWT-T/ROA",
@@ -7070,7 +6980,7 @@
             "sub_category": "Window AC",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MAW10S1DWBL-T-ROA.png"
         },
         {
             "id": "MAW12AV1QWT",
@@ -7120,7 +7030,7 @@
             "sub_category": "Window AC",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/RAC-WK0512CMRU-ROA.png"
         },
         {
             "id": "RAC-WK0612CRRU/ROA",
@@ -7150,7 +7060,7 @@
             "sub_category": "Window AC",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/VAW06R1AWTS-ROA.png"
         },
         {
             "id": "VWCS05CWT/ROA",
