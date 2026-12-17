@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 16, 2026 - 3:41 PM EST",
+    "last_updated": "December 17, 2026 - 1:15 PM EST",
     "publish_pricing": false,
     "items": [
         {
@@ -2563,6 +2563,36 @@
             "image": "images/MAD50S1QWT-ROA.png"
         },
         {
+            "id": "MSU16UW6WB/ROA",
+            "name": "Midea 1.6 Gallon Smart Ultrasonic Humidifier, Dual Warm & Cool, Balck, RB",
+            "category": "Dehumidifiers",
+            "parent_category": "Refurbished",
+            "sub_category": "Dehumidifiers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "PSU10E2FWW/ROA",
+            "name": "Pelonis 1-Gallon Cool Mist Humidifier, White, RB",
+            "category": "Dehumidifiers",
+            "parent_category": "Refurbished",
+            "sub_category": "Dehumidifiers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "PSU12W1WW/ROA",
+            "name": "Pelonis 1.2-gallon Warm Mist Humidifier, White - RB",
+            "category": "Dehumidifiers",
+            "parent_category": "Refurbished",
+            "sub_category": "Dehumidifiers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "VPMS05BWT/ROA",
             "name": "Vissani 5000 BTU115V Portable Air Conditioner/Dehumidifier, RB",
             "category": "Dehumidifiers",
@@ -3383,6 +3413,16 @@
             "image": "images/CBT1-3007-BLY.png"
         },
         {
+            "id": "CBT1-6002-SLV",
+            "name": "Barbasol T-Blade Trimmer",
+            "category": "Grooming",
+            "parent_category": "Health & Personal Care",
+            "sub_category": "Grooming",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/CBT1-6002-SLV.png"
+        },
+        {
             "id": "CBT1-7001-SIG",
             "name": "Barbasol Vacuum lcd Beard Trimmer, Rechargeable, Adjustable Settings, Blk",
             "category": "Grooming",
@@ -4143,6 +4183,16 @@
             "image": "images/H-3013.png"
         },
         {
+            "id": "HO-0201/ROA",
+            "name": "Pelonis Oil Filled Radiator Heater, RB",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "HO-0250H",
             "name": "Pelonis Oil Filled Radiator Heater",
             "category": "Heaters",
@@ -4151,6 +4201,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/HO-0250H.png"
+        },
+        {
+            "id": "HO-0279/ROA",
+            "name": "Pelonis Oil Filled Radiator Heater, RB",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
             "id": "MSH20Q3ABB/RBO",
@@ -4221,6 +4281,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/MSHC23R6-ROA.png"
+        },
+        {
+            "id": "MSHC30TD5BBV/ROA",
+            "name": "Midea 30\" Ceramic Tower Heater with Remote Control & Eco Mode, RB",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
             "id": "MTDR-06WC/ROA",
@@ -4303,6 +4373,26 @@
             "image": "images/PSH20Q3AWW-RBO.png"
         },
         {
+            "id": "PSHF10M1ABB/ROA",
+            "name": "Pelonis Portable Fan Heater, Black, RB",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "PSHF10M1AWW/ROA",
+            "name": "Pelonis Portable Fan Heater, White, RB",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "RSWW1",
             "name": "RCA Hot Water Heater Shut off System",
             "category": "Heaters",
@@ -4360,7 +4450,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/WSH0702AWW-ROA.png"
         },
         {
             "id": "WSH10C2ABB/ROA",
@@ -4370,7 +4460,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/WSH10C2ABB-ROA.png"
         },
         {
             "id": "WSH10C2AWW/ROA",
@@ -4380,7 +4470,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/WSH10C2AWW-ROA.png"
         },
         {
             "id": "WSH3-1002-WHT/ROA",
@@ -5863,6 +5953,16 @@
             "image": "images/FPB2225K.png"
         },
         {
+            "id": "FWPB502K",
+            "name": "Fisher 5,000 mAh Megaplus PRO Charge, Black",
+            "category": "Power Banks",
+            "parent_category": "Electronics",
+            "sub_category": "Power Banks",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/FWPB502K.png"
+        },
+        {
             "id": "FWPB502W",
             "name": "Fisher 5,000 mAh Megaplus PRO Charge, White",
             "category": "Power Banks",
@@ -6763,6 +6863,26 @@
             "image": "images/WTO1-1022-WHT.png"
         },
         {
+            "id": "MSWMT24JR/ROA",
+            "name": "Mainstays 36\" Tall 3-Speed Oscillating Tower Fan, Black, RB",
+            "category": "Tower Fans",
+            "parent_category": "Refurbished",
+            "sub_category": "Tower Fans",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "MSWMT24MB/ROA",
+            "name": "Mainstays Modern 3-Speed Oscillating Tower Fan, 28\" Tall, Black, RB",
+            "category": "Tower Fans",
+            "parent_category": "Refurbished",
+            "sub_category": "Tower Fans",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "BDSV53-BLK",
             "name": "Black & Decker Power Series Flex 3-in-1 Stick Vacuum",
             "category": "Vacuums",
@@ -6880,7 +7000,7 @@
             "sub_category": "Window AC",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/CL-RAC05MW-22-ROA.png"
         },
         {
             "id": "EWR05E",
@@ -6940,7 +7060,7 @@
             "sub_category": "Window AC",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/LW5024-ROA.png"
         },
         {
             "id": "MAW06R1WWT-T/ROA",
