@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 17, 2026 - 1:15 PM EST",
+    "last_updated": "December 18, 2026 - 1:14 PM EST",
     "publish_pricing": false,
     "items": [
         {
@@ -401,6 +401,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/JB-920W.png"
+        },
+        {
+            "id": "JBS-1000BK",
+            "name": "BRENTWOOD Select Professional Smart Blender w/ 1000w Ice Crushing Power, Large 8.5-Cup Plastic Jar, SS Blades, Black",
+            "category": "Blenders & Mixers",
+            "parent_category": "Small Kitchen Appliances",
+            "sub_category": "Blenders & Mixers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/JBS-1000BK.png"
         },
         {
             "id": "JBS-500BK",
@@ -1793,16 +1803,6 @@
             "image": "images/EPB-3002.png"
         },
         {
-            "id": "J-230BT-BLK",
-            "name": "QFX Radio Cassette Recorder - Black",
-            "category": "Boombox",
-            "parent_category": "Audio",
-            "sub_category": "Boombox",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/J-230BT-BLK.png"
-        },
-        {
             "id": "J-230BT-BLU",
             "name": "QFX Radio Cassette Recorder - Blue",
             "category": "Boombox",
@@ -2463,16 +2463,6 @@
             "image": "images/HPXKX550.png"
         },
         {
-            "id": "QUB9003",
-            "name": "QUB Wireless Mouse",
-            "category": "Computing",
-            "parent_category": "Electronics",
-            "sub_category": "Computing",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/QUB9003.png"
-        },
-        {
             "id": "KF-9400",
             "name": "Cookinex Portable Induction Cooktop Countertop Burner",
             "category": "Major Appliances",
@@ -2791,6 +2781,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/HPXBT985.png"
+        },
+        {
+            "id": "HPXBT999BK",
+            "name": "Sentry True Wireless Sport Earbuds, Blk",
+            "category": "Earphones",
+            "parent_category": "Audio",
+            "sub_category": "Earphones",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/HPXBT999BK.png"
         },
         {
             "id": "HPXBTA105",
@@ -3361,16 +3361,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/CBH1-4006-SIG.png"
-        },
-        {
-            "id": "CBH1-4007-VTN",
-            "name": "Barbasol Rechargeable Cordless Hair Clipper, SS Blades",
-            "category": "Grooming",
-            "parent_category": "Health & Personal Care",
-            "sub_category": "Grooming",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/CBH1-4007-VTN.png"
         },
         {
             "id": "CBK1-6001-TIN",
@@ -5763,16 +5753,6 @@
             "image": "images/SP-18RBT.png"
         },
         {
-            "id": "SP-2080RBT",
-            "name": "Dolphin Dual 8\u201d High Power Party Speaker with  Wireless Microphone",
-            "category": "Party Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Party Speakers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/SP-2080RBT.png"
-        },
-        {
             "id": "SP-2600RBT",
             "name": "Dolphin Dual 6.5\" Party Speaker w/Shoulder Strap",
             "category": "Party Speakers",
@@ -6911,16 +6891,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/NV-09163.png"
-        },
-        {
-            "id": "STM-4000BK",
-            "name": "BRENTWOOD 1100w Steam Mop Hard Floor Steamer Tile and Wood Cleaner, Black",
-            "category": "Vacuums",
-            "parent_category": "Home & Office",
-            "sub_category": "Vacuums",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/STM-4000BK.png"
         },
         {
             "id": "VC-450-BLU",
