@@ -1,7 +1,17 @@
 {
-    "last_updated": "December 18, 2026 - 1:14 PM EST",
+    "last_updated": "December 21, 2026 - 11:01 AM EST",
     "publish_pricing": false,
     "items": [
+        {
+            "id": "AF-202BKC",
+            "name": "BRENTWOOD 2.0 AIR Fryer, Copper",
+            "category": "Air Fryers",
+            "parent_category": "Small Kitchen Appliances",
+            "sub_category": "Air Fryers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/AF-202BKC.png"
+        },
         {
             "id": "AF-2400SI",
             "name": "Brentwood 24-Qt Convection Air Fryer Toaster Oven, Silver",
@@ -21,6 +31,26 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/AF-400DBK.png"
+        },
+        {
+            "id": "AF-454BK",
+            "name": "Brentwood 4.5-Quart Air Fryer with Easy View Window, 60 Minute Timer & Temp. Control, Black",
+            "category": "Air Fryers",
+            "parent_category": "Small Kitchen Appliances",
+            "sub_category": "Air Fryers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/AF-454BK.png"
+        },
+        {
+            "id": "AF-800DBK",
+            "name": "BRENTWOOD XL 8-Quart Digital Air Fryer with Clear View Window, Touch Display, 8 Presets, 60 Minute Timer & Temp. Control",
+            "category": "Air Fryers",
+            "parent_category": "Small Kitchen Appliances",
+            "sub_category": "Air Fryers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/AF-800DBK.png"
         },
         {
             "id": "SM-AIR-1899/RBO",
@@ -93,6 +123,16 @@
             "image": "images/ANT-22.png"
         },
         {
+            "id": "ANT-7-BLK",
+            "name": "QFX Indoor antenna - Black",
+            "category": "Antennas",
+            "parent_category": "Electronics",
+            "sub_category": "Antennas",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/ANT-7-BLK.png"
+        },
+        {
             "id": "ANT1080E",
             "name": "RCA Ultra-Thin HDTV Antenna",
             "category": "Antennas",
@@ -161,6 +201,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/62683G.png"
+        },
+        {
+            "id": "6706-000",
+            "name": "Oster 10-Speed Plastic Jar Blender, 450-Watt, Black",
+            "category": "Blenders & Mixers",
+            "parent_category": "Small Kitchen Appliances",
+            "sub_category": "Blenders & Mixers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/6706-000.png"
         },
         {
             "id": "BL1400DG-RFP",
@@ -623,6 +673,16 @@
             "image": "images/BT-112-BLK.png"
         },
         {
+            "id": "BT-112-BLU",
+            "name": "QFX Portable BT Rechargeable Speaker + Multi-Color LED Party Lights, Blue",
+            "category": "Bluetooth Speakers",
+            "parent_category": "Audio",
+            "sub_category": "Bluetooth Speakers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/BT-112-BLU.png"
+        },
+        {
             "id": "BT-112-RED",
             "name": "QFX Portable BT Rechargeable Speaker + Multi-Color LED Party Lights, Red",
             "category": "Bluetooth Speakers",
@@ -743,6 +803,16 @@
             "image": "images/BT-1985-BLU.png"
         },
         {
+            "id": "BT-2024-BLK",
+            "name": "QFX Retro Truck Dual 2\u201d BT Speaker with Bass Radiator and On-The-Go LED Lights, Black",
+            "category": "Bluetooth Speakers",
+            "parent_category": "Audio",
+            "sub_category": "Bluetooth Speakers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/BT-2024-BLK.png"
+        },
+        {
             "id": "BT-2024-SIL",
             "name": "QFX Retro Truck Dual 2\u201d BT Speaker with Bass Radiator and On-The-Go LED Lights, Silver",
             "category": "Bluetooth Speakers",
@@ -751,6 +821,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/BT-2024-SIL.png"
+        },
+        {
+            "id": "BT-210",
+            "name": "QFX Portable Rechargeable BT Speaker with Multi-Color Party Lights",
+            "category": "Bluetooth Speakers",
+            "parent_category": "Audio",
+            "sub_category": "Bluetooth Speakers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/BT-210.png"
         },
         {
             "id": "BT-220",
@@ -823,6 +903,26 @@
             "image": "images/BT-35.png"
         },
         {
+            "id": "BT-37-HOL",
+            "name": "QFX 16 OZ. SS Insulated Mug + BT Party Speaker + Bonus Lid, Holiday Design",
+            "category": "Bluetooth Speakers",
+            "parent_category": "Audio",
+            "sub_category": "Bluetooth Speakers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "BT-37-VAL",
+            "name": "QFX 16 OZ. SS Insulated Mug + BT Party Speaker + Bonus Lid, Valentine Design",
+            "category": "Bluetooth Speakers",
+            "parent_category": "Audio",
+            "sub_category": "Bluetooth Speakers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "BT-47-BLU",
             "name": "QFX SS 40 Oz. Insulated Tumbler + BT Speaker with Multi-Color LED Lights, Blue",
             "category": "Bluetooth Speakers",
@@ -881,6 +981,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/BT-9.png"
+        },
+        {
+            "id": "BT-94-BLK",
+            "name": "QFX 3\u201d Bodypack BT Rechargeable Portable PA + Headworn MIC",
+            "category": "Bluetooth Speakers",
+            "parent_category": "Audio",
+            "sub_category": "Bluetooth Speakers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
             "id": "BT248B",
@@ -1143,6 +1253,16 @@
             "image": "images/HPXSPBTRGB.png"
         },
         {
+            "id": "KAR-990",
+            "name": "QFX 14.1\" High Definition WIFI Touch Screen Party Speaker System with Wireless Mic",
+            "category": "Bluetooth Speakers",
+            "parent_category": "Audio",
+            "sub_category": "Bluetooth Speakers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/KAR-990.png"
+        },
+        {
             "id": "KB-85R",
             "name": "Dolphin Portable 8\" Karaoke Speaker w/ Tablet",
             "category": "Bluetooth Speakers",
@@ -1353,6 +1473,26 @@
             "image": "images/PBX-2122.png"
         },
         {
+            "id": "PBX-265",
+            "name": "QFX Dual 6.5\u201d Portable Rechargeable BT LED Party Speaker + Wireless Mic",
+            "category": "Bluetooth Speakers",
+            "parent_category": "Audio",
+            "sub_category": "Bluetooth Speakers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "PBX-267",
+            "name": "QFX Dual 6.5\u201d Portable Rechargeable BT Party Speaker + Wireless Mic",
+            "category": "Bluetooth Speakers",
+            "parent_category": "Audio",
+            "sub_category": "Bluetooth Speakers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "PBX-288",
             "name": "QFX Dual 8\u201d Portable Rechargeable BT Speaker with LED Party Lights",
             "category": "Bluetooth Speakers",
@@ -1381,6 +1521,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/PBX-616SM.png"
+        },
+        {
+            "id": "PBX-66",
+            "name": "QFX 6.5\u201d Portable Rechargeable BT Party Speaker + Wireless Mic",
+            "category": "Bluetooth Speakers",
+            "parent_category": "Audio",
+            "sub_category": "Bluetooth Speakers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
             "id": "PBX-68SM",
@@ -1593,16 +1743,6 @@
             "image": "images/SP-3115RBT.png"
         },
         {
-            "id": "SP-3210RBT",
-            "name": "Dolphin Dual 10\" Speaker w/ Wireless Mic",
-            "category": "Bluetooth Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Bluetooth Speakers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/SP-3210RBT.png"
-        },
-        {
             "id": "TMS-801-BLU",
             "name": "QFX Translucent Bluetooth Speaker",
             "category": "Bluetooth Speakers",
@@ -1803,6 +1943,16 @@
             "image": "images/EPB-3002.png"
         },
         {
+            "id": "J-200BT",
+            "name": "QFX Portable BT CD Player & Cassette Rec.",
+            "category": "Boombox",
+            "parent_category": "Audio",
+            "sub_category": "Boombox",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/J-200BT.png"
+        },
+        {
             "id": "J-230BT-BLU",
             "name": "QFX Radio Cassette Recorder - Blue",
             "category": "Boombox",
@@ -1833,6 +1983,46 @@
             "image": "images/J-250BT-BLK.png"
         },
         {
+            "id": "J-280BT-BLK",
+            "name": "QFX Portable CD Player & Cassette Recorder + BT Boombox, Black",
+            "category": "Boombox",
+            "parent_category": "Audio",
+            "sub_category": "Boombox",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "J-280BT-BLU",
+            "name": "QFX Portable CD Player & Cassette Recorder + BT Boombox, Blue",
+            "category": "Boombox",
+            "parent_category": "Audio",
+            "sub_category": "Boombox",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "J-280BT-RED",
+            "name": "QFX Portable CD Player & Cassette Recorder + BT Boombox, Red",
+            "category": "Boombox",
+            "parent_category": "Audio",
+            "sub_category": "Boombox",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "J-280BT-SIL",
+            "name": "QFX Portable CD Player & Cassette Recorder + BT Boombox, Silver",
+            "category": "Boombox",
+            "parent_category": "Audio",
+            "sub_category": "Boombox",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "J-290BT-BLK",
             "name": "QFX Portable CD Player and Cassette Recorder + BT Boombox, Black",
             "category": "Boombox",
@@ -1841,6 +2031,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/J-290BT-BLK.png"
+        },
+        {
+            "id": "J-290BT-SIL",
+            "name": "QFX Portable CD Player and Cassette Recorder + BT Boombox, Silver",
+            "category": "Boombox",
+            "parent_category": "Audio",
+            "sub_category": "Boombox",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/J-290BT-SIL.png"
         },
         {
             "id": "PRCD667",
@@ -2151,6 +2351,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/CG-158W.png"
+        },
+        {
+            "id": "CG-162S",
+            "name": "BRENTWOOD 75-Gram Electric Wet & Dry Coffee Bean, Herb, & Spice Grinder, Black",
+            "category": "Coffee & Tea",
+            "parent_category": "Small Kitchen Appliances",
+            "sub_category": "Coffee & Tea",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/CG-162S.png"
         },
         {
             "id": "CTS-1000",
@@ -3223,6 +3433,16 @@
             "image": "images/ED-250-R.png"
         },
         {
+            "id": "FP-549BK",
+            "name": "BRENTWOOD 2-Speed Food Processor, Black",
+            "category": "Food Processors",
+            "parent_category": "Small Kitchen Appliances",
+            "sub_category": "Food Processors",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/FP-549BK.png"
+        },
+        {
             "id": "FP-581",
             "name": "BRENTWOOD Select 12-Cup Food Processor, SS",
             "category": "Food Processors",
@@ -3231,6 +3451,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/FP-581.png"
+        },
+        {
+            "id": "FP-586BK",
+            "name": "BRENTWOOD 350W 8-Cup 2 Speed Food Processor, SS Blades, Black",
+            "category": "Food Processors",
+            "parent_category": "Small Kitchen Appliances",
+            "sub_category": "Food Processors",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
             "id": "HB-38BK",
@@ -3251,6 +3481,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/HB-38W.png"
+        },
+        {
+            "id": "KA-5022G",
+            "name": "Brentwood Food Chopper & Vegetable Dicer with 6.75-Cup Storage Container & SS Blades, Green",
+            "category": "Food Processors",
+            "parent_category": "Small Kitchen Appliances",
+            "sub_category": "Food Processors",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
             "id": "MC-102BK",
@@ -3361,6 +3601,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/CBH1-4006-SIG.png"
+        },
+        {
+            "id": "CBH1-4007-VTN",
+            "name": "Barbasol Rechargeable Cordless Hair Clipper, SS Blades",
+            "category": "Grooming",
+            "parent_category": "Health & Personal Care",
+            "sub_category": "Grooming",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/CBH1-4007-VTN.png"
         },
         {
             "id": "CBK1-6001-TIN",
@@ -3683,6 +3933,46 @@
             "image": "images/HP-E180-WHT.png"
         },
         {
+            "id": "HP-E190-BLK",
+            "name": "QFX BT 5.4 Rechargeable TWS Earbuds with Digital Display Charging Case",
+            "category": "Headphones",
+            "parent_category": "Audio",
+            "sub_category": "Headphones",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "HP-E310-BLK",
+            "name": "QFX Purse BT Rechargeable TWS Ear-Ring Earbuds with USB Charging Case, Black",
+            "category": "Headphones",
+            "parent_category": "Audio",
+            "sub_category": "Headphones",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "HP-E310-IVY",
+            "name": "QFX Purse BT Rechargeable TWS Ear-Ring Earbuds with USB Charging Case, White",
+            "category": "Headphones",
+            "parent_category": "Audio",
+            "sub_category": "Headphones",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "HP-E310-PNK",
+            "name": "QFX Purse BT Rechargeable TWS Ear-Ring Earbuds with USB Charging Case, Pink",
+            "category": "Headphones",
+            "parent_category": "Audio",
+            "sub_category": "Headphones",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "HP-E60-BLK",
             "name": "QFX Sweatproof BT 5.3 Rechargeable TWS Over-The-Ear Open-Ear Headphones with Charging Case, Black",
             "category": "Headphones",
@@ -3721,6 +4011,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/HP-E60-WHT.png"
+        },
+        {
+            "id": "HP-E80-SIL",
+            "name": "QFX Sweatproof BT 5.4 Rechargeable TWS Open Ear-Ring Headphones with Charging Case",
+            "category": "Headphones",
+            "parent_category": "Audio",
+            "sub_category": "Headphones",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
             "id": "HPBT195K",
@@ -4743,6 +5043,26 @@
             "image": "images/TS-337.png"
         },
         {
+            "id": "TS-361BK",
+            "name": "BRENTWOOD Electric Double Burner, Blk",
+            "category": "Heating & Cooking",
+            "parent_category": "Small Kitchen Appliances",
+            "sub_category": "Heating & Cooking",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/TS-361BK.png"
+        },
+        {
+            "id": "TS-361W",
+            "name": "BRENTWOOD Electric Double Burner, Wht",
+            "category": "Heating & Cooking",
+            "parent_category": "Small Kitchen Appliances",
+            "sub_category": "Heating & Cooking",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/TS-361W.png"
+        },
+        {
             "id": "TS-372",
             "name": "BRENTWOOD 1440W Double Electric Hotplate Chromed",
             "category": "Heating & Cooking",
@@ -4853,6 +5173,46 @@
             "image": "images/CE-IR941.png"
         },
         {
+            "id": "GS2W",
+            "name": "CONAIR Handheld Travel Fabric Steamer, White",
+            "category": "Irons",
+            "parent_category": "Home & Office",
+            "sub_category": "Irons",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "IM-14G",
+            "name": "Impress Compact & Lightweight Steam & Dry Iron, Grey",
+            "category": "Irons",
+            "parent_category": "Home & Office",
+            "sub_category": "Irons",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/IM-14G.png"
+        },
+        {
+            "id": "IM-36CR",
+            "name": "Impress Cord Reel Iron - NS/SPR/BST",
+            "category": "Irons",
+            "parent_category": "Home & Office",
+            "sub_category": "Irons",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/IM-36CR.png"
+        },
+        {
+            "id": "MPI-42BK",
+            "name": "BRENTWOOD Portable Handheld Garment Iron Steamer",
+            "category": "Irons",
+            "parent_category": "Home & Office",
+            "sub_category": "Irons",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/MPI-42BK.png"
+        },
+        {
             "id": "MPI-51BK",
             "name": "BRENTWOOD Non-Stick Steam Iron w/ 8ft Cord",
             "category": "Irons",
@@ -4861,6 +5221,56 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/MPI-51BK.png"
+        },
+        {
+            "id": "MPI-51W",
+            "name": "BRENTWOOD Non-Stick Steam Iron w/ 8ft Cord",
+            "category": "Irons",
+            "parent_category": "Home & Office",
+            "sub_category": "Irons",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/MPI-51W.png"
+        },
+        {
+            "id": "MPI-59BK",
+            "name": "BRENTWOOD Non-Stick Steam/Dry, Iron w/ retractable cord, Black",
+            "category": "Irons",
+            "parent_category": "Home & Office",
+            "sub_category": "Irons",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/MPI-59BK.png"
+        },
+        {
+            "id": "MPI-59R",
+            "name": "BRENTWOOD Non-Stick Steam/Dry, Iron w/ retractable cord, Red",
+            "category": "Irons",
+            "parent_category": "Home & Office",
+            "sub_category": "Irons",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/MPI-59R.png"
+        },
+        {
+            "id": "MPI-59W",
+            "name": "BRENTWOOD Non-Stick Steam/Dry, Iron w/ retractable cord, White",
+            "category": "Irons",
+            "parent_category": "Home & Office",
+            "sub_category": "Irons",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/MPI-59W.png"
+        },
+        {
+            "id": "MPI-69BKRG",
+            "name": "Brentwood Non-Stick Steam Iron with Temp. Dial, Spray, & Self-Cleaning Functions, Black Rose Gold",
+            "category": "Irons",
+            "parent_category": "Home & Office",
+            "sub_category": "Irons",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/MPI-69BKRG.png"
         },
         {
             "id": "MPI-70",
@@ -5171,6 +5581,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/MG-1-RED.png"
+        },
+        {
+            "id": "M-106-BLK",
+            "name": "QFX Cardioid Dynamic Microphone + 10Ft Microphone Cable, Black",
+            "category": "Microphones",
+            "parent_category": "Audio",
+            "sub_category": "Microphones",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/M-106-BLK.png"
         },
         {
             "id": "M-106-SIL",
@@ -5683,6 +6103,16 @@
             "image": "images/NDS-8502.png"
         },
         {
+            "id": "PBX-1203",
+            "name": "QFX 12\" Lighted Party SPEAKER",
+            "category": "Party Speakers",
+            "parent_category": "Audio",
+            "sub_category": "Party Speakers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/PBX-1203.png"
+        },
+        {
             "id": "PBX-1206",
             "name": "QFX 12\" Lighted Party SPEAKER",
             "category": "Party Speakers",
@@ -6023,6 +6453,76 @@
             "image": "images/ER-7002-RD.png"
         },
         {
+            "id": "J-230BT-SIL",
+            "name": "QFX Radio Cassette Recorder - Silver",
+            "category": "Radios",
+            "parent_category": "Audio",
+            "sub_category": "Radios",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/J-230BT-SIL.png"
+        },
+        {
+            "id": "R-22",
+            "name": "QFX Rechargeable BT 4 Band Radio + LED Flashlight",
+            "category": "Radios",
+            "parent_category": "Audio",
+            "sub_category": "Radios",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "R-24",
+            "name": "QFX AM/FM/SW Radio",
+            "category": "Radios",
+            "parent_category": "Audio",
+            "sub_category": "Radios",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/R-24.png"
+        },
+        {
+            "id": "R-3",
+            "name": "QFX AM/FM/SW1/SW2 RADIO",
+            "category": "Radios",
+            "parent_category": "Audio",
+            "sub_category": "Radios",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/R-3.png"
+        },
+        {
+            "id": "R-333BT-BLK",
+            "name": "QFX 3 Band Radio FM/AM w/flashlight",
+            "category": "Radios",
+            "parent_category": "Audio",
+            "sub_category": "Radios",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/R-333BT-BLK.png"
+        },
+        {
+            "id": "R-333BT-BLU",
+            "name": "QFX 3 Band Radio FM/AM w/flashlight",
+            "category": "Radios",
+            "parent_category": "Audio",
+            "sub_category": "Radios",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/R-333BT-BLU.png"
+        },
+        {
+            "id": "R-333BT-RED",
+            "name": "QFX 3 Band Radio FM/AM w/flashlight",
+            "category": "Radios",
+            "parent_category": "Audio",
+            "sub_category": "Radios",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/R-333BT-RED.png"
+        },
+        {
             "id": "R-334BT-BLK",
             "name": "QFX Solar Rechargeable AM/FM/SW BT Radio + Flashlight + Floodlight, Black",
             "category": "Radios",
@@ -6051,6 +6551,26 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/R-334BT-RED.png"
+        },
+        {
+            "id": "R-42BT",
+            "name": "QFX AM/FM/SW Radio w/USB w/ Light",
+            "category": "Radios",
+            "parent_category": "Audio",
+            "sub_category": "Radios",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/R-42BT.png"
+        },
+        {
+            "id": "R-71",
+            "name": "QFX Retro Vintage-Modern Pocket AM/FM Radio with Integrated Belt/Pocket Clip",
+            "category": "Radios",
+            "parent_category": "Audio",
+            "sub_category": "Radios",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
             "id": "RCD5",
@@ -6113,6 +6633,16 @@
             "image": "images/MAW08HV1CWT-ROA.png"
         },
         {
+            "id": "RCR414BHE1",
+            "name": "RCA 4-Device Universal Remote",
+            "category": "Remotes",
+            "parent_category": "Electronics",
+            "sub_category": "Remotes",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/RCR414BHE1.png"
+        },
+        {
             "id": "RCR504BE",
             "name": "RCA Universal Remote 4",
             "category": "Remotes",
@@ -6151,6 +6681,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/REM-13-SIL.png"
+        },
+        {
+            "id": "REM-30R",
+            "name": "QFX Glow-In-The Dark Replacement ROKU TV Remote Control",
+            "category": "Remotes",
+            "parent_category": "Electronics",
+            "sub_category": "Remotes",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
             "id": "REM-6",
@@ -6323,14 +6863,34 @@
             "image": "images/SC-130S.png"
         },
         {
+            "id": "SC-157R",
+            "name": "BRENTWOOD Select 7 Quart Slow Cooker, Red",
+            "category": "Slow Cookers",
+            "parent_category": "Small Kitchen Appliances",
+            "sub_category": "Slow Cookers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "SC-157S",
-            "name": "BRENTWOOD Select 7 Quart Slow Cooker",
+            "name": "BRENTWOOD Select 7 Quart Slow Cooker, Silver",
             "category": "Slow Cookers",
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Slow Cookers",
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/SC-157S.png"
+        },
+        {
+            "id": "SC-157W",
+            "name": "BRENTWOOD Select 7 Quart Slow Cooker, White",
+            "category": "Slow Cookers",
+            "parent_category": "Small Kitchen Appliances",
+            "sub_category": "Slow Cookers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
             "id": "SM-SC-900",
