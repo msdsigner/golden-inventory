@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 21, 2026 - 11:01 AM EST",
+    "last_updated": "December 21, 2026 - 12:04 PM EST",
     "publish_pricing": false,
     "items": [
         {
@@ -91,6 +91,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/HPXSPBT14.png"
+        },
+        {
+            "id": "RC551",
+            "name": "RCA Digital Radio Alarm Clock",
+            "category": "Alarm Clocks",
+            "parent_category": "Home & Office",
+            "sub_category": "Alarm Clocks",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/RC551.png"
         },
         {
             "id": "ANT-100",
@@ -413,6 +423,16 @@
             "image": "images/JB-220B.png"
         },
         {
+            "id": "JB-220R",
+            "name": "BRENTWOOD 12 Speed Blender Plastic Jar - Red",
+            "category": "Blenders & Mixers",
+            "parent_category": "Small Kitchen Appliances",
+            "sub_category": "Blenders & Mixers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/JB-220R.png"
+        },
+        {
             "id": "JB-220W",
             "name": "BRENTWOOD 12 Speed Blender Plastic Jar - White",
             "category": "Blenders & Mixers",
@@ -471,6 +491,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/JBS-500BK.png"
+        },
+        {
+            "id": "R50190-RBO",
+            "name": "Hamilton Beach 10spd Plastic Blender - RB",
+            "category": "Blenders & Mixers",
+            "parent_category": "Refurbished",
+            "sub_category": "Blenders & Mixers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/R50190-RBO.png"
         },
         {
             "id": "R56202-RBO",
@@ -910,7 +940,7 @@
             "sub_category": "Bluetooth Speakers",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/BT-37-HOL.png"
         },
         {
             "id": "BT-37-VAL",
@@ -920,7 +950,7 @@
             "sub_category": "Bluetooth Speakers",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/BT-37-VAL.png"
         },
         {
             "id": "BT-47-BLU",
@@ -990,7 +1020,7 @@
             "sub_category": "Bluetooth Speakers",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/BT-94-BLK.png"
         },
         {
             "id": "BT248B",
@@ -1480,7 +1510,7 @@
             "sub_category": "Bluetooth Speakers",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/PBX-265.png"
         },
         {
             "id": "PBX-267",
@@ -1490,7 +1520,7 @@
             "sub_category": "Bluetooth Speakers",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/PBX-267.png"
         },
         {
             "id": "PBX-288",
@@ -1530,7 +1560,7 @@
             "sub_category": "Bluetooth Speakers",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/PBX-66.png"
         },
         {
             "id": "PBX-68SM",
@@ -1990,7 +2020,7 @@
             "sub_category": "Boombox",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/J-280BT-BLK.png"
         },
         {
             "id": "J-280BT-BLU",
@@ -2000,7 +2030,7 @@
             "sub_category": "Boombox",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/J-280BT-BLU.png"
         },
         {
             "id": "J-280BT-RED",
@@ -2010,7 +2040,7 @@
             "sub_category": "Boombox",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/J-280BT-RED.png"
         },
         {
             "id": "J-280BT-SIL",
@@ -2020,7 +2050,7 @@
             "sub_category": "Boombox",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/J-280BT-SIL.png"
         },
         {
             "id": "J-290BT-BLK",
@@ -2770,7 +2800,7 @@
             "sub_category": "Dehumidifiers",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MSU16UW6WB-ROA.png"
         },
         {
             "id": "PSU10E2FWW/ROA",
@@ -2780,7 +2810,7 @@
             "sub_category": "Dehumidifiers",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/PSU10E2FWW-ROA.png"
         },
         {
             "id": "PSU12W1WW/ROA",
@@ -2790,7 +2820,7 @@
             "sub_category": "Dehumidifiers",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/PSU12W1WW-ROA.png"
         },
         {
             "id": "VPMS05BWT/ROA",
@@ -3460,7 +3490,7 @@
             "sub_category": "Food Processors",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/FP-586BK.png"
         },
         {
             "id": "HB-38BK",
@@ -3490,7 +3520,7 @@
             "sub_category": "Food Processors",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/KA-5022G.png"
         },
         {
             "id": "MC-102BK",
@@ -3940,7 +3970,7 @@
             "sub_category": "Headphones",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/HP-E190-BLK.png"
         },
         {
             "id": "HP-E310-BLK",
@@ -3950,7 +3980,7 @@
             "sub_category": "Headphones",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/HP-E310-BLK.png"
         },
         {
             "id": "HP-E310-IVY",
@@ -3960,7 +3990,7 @@
             "sub_category": "Headphones",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/HP-E310-IVY.png"
         },
         {
             "id": "HP-E310-PNK",
@@ -3970,7 +4000,7 @@
             "sub_category": "Headphones",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/HP-E310-PNK.png"
         },
         {
             "id": "HP-E60-BLK",
@@ -4020,7 +4050,7 @@
             "sub_category": "Headphones",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/HP-E80-SIL.png"
         },
         {
             "id": "HPBT195K",
@@ -4480,7 +4510,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/HO-0201-ROA.png"
         },
         {
             "id": "HO-0250H",
@@ -4500,7 +4530,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/HO-0279-ROA.png"
         },
         {
             "id": "MSH20Q3ABB/RBO",
@@ -4580,7 +4610,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MSHC30TD5BBV-ROA.png"
         },
         {
             "id": "MTDR-06WC/ROA",
@@ -4670,7 +4700,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/PSHF10M1ABB-ROA.png"
         },
         {
             "id": "PSHF10M1AWW/ROA",
@@ -4680,7 +4710,7 @@
             "sub_category": "Heaters",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/PSHF10M1AWW-ROA.png"
         },
         {
             "id": "RSWW1",
@@ -5180,7 +5210,7 @@
             "sub_category": "Irons",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/GS2W.png"
         },
         {
             "id": "IM-14G",
@@ -6470,7 +6500,7 @@
             "sub_category": "Radios",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/R-22.png"
         },
         {
             "id": "R-24",
@@ -6553,6 +6583,16 @@
             "image": "images/R-334BT-RED.png"
         },
         {
+            "id": "R-34",
+            "name": "QFX Rechargeable Pocket Size AM/FM Radio with LED Flashlight + Earphone",
+            "category": "Radios",
+            "parent_category": "Audio",
+            "sub_category": "Radios",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/R-34.png"
+        },
+        {
             "id": "R-42BT",
             "name": "QFX AM/FM/SW Radio w/USB w/ Light",
             "category": "Radios",
@@ -6570,7 +6610,7 @@
             "sub_category": "Radios",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/R-71.png"
         },
         {
             "id": "RCD5",
@@ -6581,6 +6621,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/RCD5.png"
+        },
+        {
+            "id": "RETRO-10",
+            "name": "QFX Retro Radio AM/FM",
+            "category": "Radios",
+            "parent_category": "Audio",
+            "sub_category": "Radios",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/RETRO-10.png"
         },
         {
             "id": "BC 40",
@@ -6690,7 +6740,7 @@
             "sub_category": "Remotes",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/REM-30R.png"
         },
         {
             "id": "REM-6",
@@ -6870,7 +6920,7 @@
             "sub_category": "Slow Cookers",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/SC-157R.png"
         },
         {
             "id": "SC-157S",
@@ -6890,7 +6940,7 @@
             "sub_category": "Slow Cookers",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/SC-157W.png"
         },
         {
             "id": "SM-SC-900",
@@ -7410,7 +7460,7 @@
             "sub_category": "Tower Fans",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MSWMT24JR-ROA.png"
         },
         {
             "id": "MSWMT24MB/ROA",
@@ -7420,7 +7470,7 @@
             "sub_category": "Tower Fans",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MSWMT24MB-ROA.png"
         },
         {
             "id": "BDSV53-BLK",
