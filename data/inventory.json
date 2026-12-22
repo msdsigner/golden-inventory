@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 21, 2026 - 1:14 PM EST",
+    "last_updated": "December 22, 2026 - 12:12 PM EST",
     "publish_pricing": false,
     "items": [
         {
@@ -271,16 +271,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/CE-BL029.png"
-        },
-        {
-            "id": "CE-BL229",
-            "name": "Continental 8 Speed Blender 48oz Plastic Jar - Black",
-            "category": "Blenders & Mixers",
-            "parent_category": "Small Kitchen Appliances",
-            "sub_category": "Blenders & Mixers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/CE-BL229.png"
         },
         {
             "id": "CE-MX119",
@@ -2333,16 +2323,6 @@
             "image": "images/885.png"
         },
         {
-            "id": "CE-CM249",
-            "name": "Continental Coffee Maker, 12-Cup Capacity, Pause & Serve",
-            "category": "Coffee & Tea",
-            "parent_category": "Small Kitchen Appliances",
-            "sub_category": "Coffee & Tea",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/CE-CM249.png"
-        },
-        {
             "id": "CE-CM389",
             "name": "Continental Programmable Coffee Maker 12-Cup Capacity",
             "category": "Coffee & Tea",
@@ -2831,6 +2811,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/VPMS05BWT-ROA.png"
+        },
+        {
+            "id": "VPQS05BWT/X",
+            "name": "Vissani 5000 BTU 115V Portable Air Conditioner/Dehumidifier",
+            "category": "Dehumidifiers",
+            "parent_category": "Air & Climate Control",
+            "sub_category": "Dehumidifiers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
             "id": "CCD100W6",
@@ -4773,6 +4763,16 @@
             "image": "images/WSH0702AWW-ROA.png"
         },
         {
+            "id": "WSH10C2ABB/RBO",
+            "name": "Mainstays 1500W Ceramic Fan-Force Electric Space Heater RB - Black",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "WSH10C2ABB/ROA",
             "name": "Mainstays 1500W Ceramic Fan-Force Electric Space Heater RB - Black, RB",
             "category": "Heaters",
@@ -4781,6 +4781,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/WSH10C2ABB-ROA.png"
+        },
+        {
+            "id": "WSH10C2AWW/RBO",
+            "name": "Mainstay 1500W Ceramic Fan Forced Heater RB - White",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
             "id": "WSH10C2AWW/ROA",
