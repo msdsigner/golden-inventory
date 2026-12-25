@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 22, 2026 - 6:45 PM EST",
+    "last_updated": "December 25, 2026 - 1:15 PM EST",
     "publish_pricing": false,
     "items": [
         {
@@ -353,6 +353,16 @@
             "image": "images/HB-33R.png"
         },
         {
+            "id": "HM-46R",
+            "name": "Brentwood 5-Speed Hand Mixer 150W, Red",
+            "category": "Blenders & Mixers",
+            "parent_category": "Small Kitchen Appliances",
+            "sub_category": "Blenders & Mixers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "HM-48B",
             "name": "BRENTWOOD 5 SPD HAND MIXER 150W - Black",
             "category": "Blenders & Mixers",
@@ -401,16 +411,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/JB-191W.png"
-        },
-        {
-            "id": "JB-220B",
-            "name": "BRENTWOOD 12 Speed Blender Plastic Jar - Black",
-            "category": "Blenders & Mixers",
-            "parent_category": "Small Kitchen Appliances",
-            "sub_category": "Blenders & Mixers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/JB-220B.png"
         },
         {
             "id": "JB-220R",
@@ -481,16 +481,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/JBS-500BK.png"
-        },
-        {
-            "id": "R50190-RBO",
-            "name": "Hamilton Beach 10spd Plastic Blender - RB",
-            "category": "Blenders & Mixers",
-            "parent_category": "Refurbished",
-            "sub_category": "Blenders & Mixers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/R50190-RBO.png"
         },
         {
             "id": "R56202-RBO",
@@ -821,16 +811,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/BT-1985-BLU.png"
-        },
-        {
-            "id": "BT-2024-BLK",
-            "name": "QFX Retro Truck Dual 2\u201d BT Speaker with Bass Radiator and On-The-Go LED Lights, Black",
-            "category": "Bluetooth Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Bluetooth Speakers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/BT-2024-BLK.png"
         },
         {
             "id": "BT-2024-SIL",
@@ -3723,6 +3703,16 @@
             "image": "images/HC244NGB.png"
         },
         {
+            "id": "LPG1R",
+            "name": "CONAIR Ladies All-In-One Personal Groomer",
+            "category": "Grooming",
+            "parent_category": "Health & Personal Care",
+            "sub_category": "Grooming",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/LPG1R.png"
+        },
+        {
             "id": "NV-09586",
             "name": "PRESCOTT & TAYLOR Professional Rechargeable Hair Trimmer",
             "category": "Grooming",
@@ -6323,16 +6313,6 @@
             "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
-            "id": "PX0812CWRU/ROA",
-            "name": "Toshiba 8,000 (DOE) BTU Portable Air Conditioner, Cools 350 sq. ft., RB",
-            "category": "Portable AC",
-            "parent_category": "Refurbished",
-            "sub_category": "Portable AC",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/PX0812CWRU-ROA.png"
-        },
-        {
             "id": "PX0812CWRU/ROA/NR",
             "name": "Toshiba 8,000 (DOE) BTU Portable Air Conditioner, Cools 350 sq. ft., RB, No remote",
             "category": "Portable AC",
@@ -7683,16 +7663,6 @@
             "image": "images/MAW08S1YWT-ROA.png"
         },
         {
-            "id": "MAW10S1DWBL-T/ROA",
-            "name": "Midea 10,000 BTU 115V Smart Window Air Conditioner with Comfort Sense Remote, Black, RB",
-            "category": "Window AC",
-            "parent_category": "Refurbished",
-            "sub_category": "Window AC",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/MAW10S1DWBL-T-ROA.png"
-        },
-        {
             "id": "MAW12AV1QWT",
             "name": "Midea 12,000 BTU DOE U-Shaped Smart Window Air Conditioner, for spaces up to 550 sq. ft.",
             "category": "Window AC",
@@ -7731,6 +7701,26 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/MAW14S1YWT-ROA.png"
+        },
+        {
+            "id": "MAW18RA1CWT",
+            "name": "Midea 18,000 BTU Smart Window AC with Remote",
+            "category": "Window AC",
+            "parent_category": "Air & Climate Control",
+            "sub_category": "Window AC",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "MAW18RA1CWT/ROA",
+            "name": "Midea 18,000 BTU Smart Window AC with Remote, RB",
+            "category": "Window AC",
+            "parent_category": "Refurbished",
+            "sub_category": "Window AC",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
             "id": "RAC-WK0512CMRU/ROA",
