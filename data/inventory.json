@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 25, 2026 - 1:15 PM EST",
+    "last_updated": "December 27, 2026 - 1:07 PM EST",
     "publish_pricing": false,
     "items": [
         {
@@ -3573,6 +3573,16 @@
             "image": "images/9314-300.png"
         },
         {
+            "id": "9916-817",
+            "name": "Wahl Beard with Self-Sharpening Carbon Steel Blades",
+            "category": "Grooming",
+            "parent_category": "Health & Personal Care",
+            "sub_category": "Grooming",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/9916-817.png"
+        },
+        {
             "id": "CBF1-2001-BLK",
             "name": "Barbasol Rechargeable Foil Shaver, Pop-up Trimmer, Giftbox",
             "category": "Grooming",
@@ -3691,6 +3701,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/CXT1-3500-WM1.png"
+        },
+        {
+            "id": "CXT1-6002-HYP",
+            "name": "Xtreme Cutting Edge Rechargeable Hypoallergenic T-Blade Zero Gapped Trimmer",
+            "category": "Grooming",
+            "parent_category": "Health & Personal Care",
+            "sub_category": "Grooming",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/CXT1-6002-HYP.png"
         },
         {
             "id": "HC244NGB",
