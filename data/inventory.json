@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 29, 2026 - 1:15 PM EST",
+    "last_updated": "December 29, 2026 - 1:18 PM EST",
     "publish_pricing": false,
     "items": [
         {
@@ -360,7 +360,7 @@
             "sub_category": "Blenders & Mixers",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/HM-46R.png"
         },
         {
             "id": "HM-48B",
@@ -7670,7 +7670,7 @@
             "sub_category": "Window AC",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MAW18RA1CWT.png"
         },
         {
             "id": "MAW18RA1CWT/ROA",
@@ -7680,7 +7680,7 @@
             "sub_category": "Window AC",
             "price": "Hidden",
             "available": "Hidden",
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MAW18RA1CWT.png"
         },
         {
             "id": "RAC-WK0512CMRU/ROA",
