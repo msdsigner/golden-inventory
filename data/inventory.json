@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 29, 2026 - 1:18 PM EST",
+    "last_updated": "December 30, 2026 - 11:20 AM EST",
     "publish_pricing": false,
     "items": [
         {
@@ -731,16 +731,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/BT-17-BLU.png"
-        },
-        {
-            "id": "BT-17-FTB",
-            "name": "QFX SS 16.oz Insulated Mug + BT Speaker With Multi-Color LED Lights, Soccer",
-            "category": "Bluetooth Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Bluetooth Speakers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/BT-17-FTB.png"
         },
         {
             "id": "BT-17-RED",
@@ -2813,16 +2803,6 @@
             "image": "images/VPMS05BWT.png"
         },
         {
-            "id": "VPQS05BWT/X",
-            "name": "Vissani 5000 BTU 115V Portable Air Conditioner/Dehumidifier",
-            "category": "Dehumidifiers",
-            "parent_category": "Air & Climate Control",
-            "sub_category": "Dehumidifiers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/VPQS05BWT-X.png"
-        },
-        {
             "id": "CCD100W6",
             "name": "Commercial Chef Food Dehydrator, 280 Watts, White",
             "category": "Dehydrators",
@@ -3583,16 +3563,6 @@
             "image": "images/9314-300.png"
         },
         {
-            "id": "9916-817",
-            "name": "Wahl Beard with Self-Sharpening Carbon Steel Blades",
-            "category": "Grooming",
-            "parent_category": "Health & Personal Care",
-            "sub_category": "Grooming",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/9916-817.png"
-        },
-        {
             "id": "CBF1-2001-BLK",
             "name": "Barbasol Rechargeable Foil Shaver, Pop-up Trimmer, Giftbox",
             "category": "Grooming",
@@ -3711,16 +3681,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/CXT1-3500-WM1.png"
-        },
-        {
-            "id": "CXT1-6002-HYP",
-            "name": "Xtreme Cutting Edge Rechargeable Hypoallergenic T-Blade Zero Gapped Trimmer",
-            "category": "Grooming",
-            "parent_category": "Health & Personal Care",
-            "sub_category": "Grooming",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/CXT1-6002-HYP.png"
         },
         {
             "id": "HC244NGB",
@@ -4641,16 +4601,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/PSH08F1ABB-ROA.png"
-        },
-        {
-            "id": "PSH08F1AWW/ROA",
-            "name": "Pelonis 1500W 3-Spd Fan Forced Heater, RB, White - RB",
-            "category": "Heaters",
-            "parent_category": "Refurbished",
-            "sub_category": "Heaters",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/PSH08F1AWW-ROA.png"
         },
         {
             "id": "PSH20Q3ABB/RBO",
@@ -5733,16 +5683,6 @@
             "image": "images/MCX11B.png"
         },
         {
-            "id": "MCX11BL",
-            "name": "Dolphin UHF Wireless Microphone, Blue",
-            "category": "Microphones",
-            "parent_category": "Audio",
-            "sub_category": "Microphones",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/MCX11BL.png"
-        },
-        {
             "id": "MCX11R",
             "name": "Dolphin UHF Wireless Microphone, Red",
             "category": "Microphones",
@@ -5861,16 +5801,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/NNSC64MWC-RBO.png"
-        },
-        {
-            "id": "NNSU64LBC/RBO",
-            "name": "Panasonic Countertop Microwave Oven, 1.3 Cu Ft 1100W, RB, Black",
-            "category": "Microwaves",
-            "parent_category": "Refurbished",
-            "sub_category": "Microwaves",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/NNSU64LBC-RBO.png"
         },
         {
             "id": "NNSU65NWC/RBO",
@@ -6643,16 +6573,6 @@
             "image": "images/MAW08HV1CWT-ROA.png"
         },
         {
-            "id": "RCR414BHE1",
-            "name": "RCA 4-Device Universal Remote",
-            "category": "Remotes",
-            "parent_category": "Electronics",
-            "sub_category": "Remotes",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/RCR414BHE1.png"
-        },
-        {
             "id": "RCR504BE",
             "name": "RCA Universal Remote 4",
             "category": "Remotes",
@@ -6751,16 +6671,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/CE23201.png"
-        },
-        {
-            "id": "CE23219",
-            "name": "Continental 12 Cup Rice Cooker - Black",
-            "category": "Rice Cookers",
-            "parent_category": "Small Kitchen Appliances",
-            "sub_category": "Rice Cookers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/CE23219.png"
         },
         {
             "id": "IM-4110CR",
@@ -6983,16 +6893,6 @@
             "image": "images/STA-10.png"
         },
         {
-            "id": "37210",
-            "name": "GE 6 Outlet Surge Protector, 840 Joules 4' Cord, White",
-            "category": "Surge Protectors",
-            "parent_category": "Electronics",
-            "sub_category": "Surge Protectors",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/37210.png"
-        },
-        {
             "id": "GG-16103MS",
             "name": "GoGreen Power 6-Outlet Mini Surge Protector",
             "category": "Surge Protectors",
@@ -7181,16 +7081,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/SM-720-8712.png"
-        },
-        {
-            "id": "SM-720-8730",
-            "name": "Emerald Full Motion Wall Mount 32\" to 85\"",
-            "category": "TV Wall Mounts",
-            "parent_category": "Home & Office",
-            "sub_category": "TV Wall Mounts",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/SM-720-8730.png"
         },
         {
             "id": "SM-720-8904C",
