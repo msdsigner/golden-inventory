@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 30, 2026 - 11:20 AM EST",
+    "last_updated": "January 1, 2027 - 11:18 AM EST",
     "publish_pricing": false,
     "items": [
         {
@@ -1923,16 +1923,6 @@
             "image": "images/XL-4120.png"
         },
         {
-            "id": "EPB-3002",
-            "name": "Emerson BT Boombox cass-AM/FM-CD-MP3",
-            "category": "Boombox",
-            "parent_category": "Audio",
-            "sub_category": "Boombox",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/EPB-3002.png"
-        },
-        {
             "id": "J-200BT",
             "name": "QFX Portable BT CD Player & Cassette Rec.",
             "category": "Boombox",
@@ -2801,6 +2791,16 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/VPMS05BWT.png"
+        },
+        {
+            "id": "VPQS05BWT/ROA",
+            "name": "Vissani 5000 BTU 115V Portable Air Conditioner/Dehumidifier, RB",
+            "category": "Dehumidifiers",
+            "parent_category": "Refurbished",
+            "sub_category": "Dehumidifiers",
+            "price": "Hidden",
+            "available": "Hidden",
+            "image": "images/VPQS05BWT-X.png"
         },
         {
             "id": "CCD100W6",
@@ -6101,16 +6101,6 @@
             "price": "Hidden",
             "available": "Hidden",
             "image": "images/SP-18RBT.png"
-        },
-        {
-            "id": "SP-2600RBT",
-            "name": "Dolphin Dual 6.5\" Party Speaker w/Shoulder Strap",
-            "category": "Party Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Party Speakers",
-            "price": "Hidden",
-            "available": "Hidden",
-            "image": "images/SP-2600RBT.png"
         },
         {
             "id": "SP-885RBT",
